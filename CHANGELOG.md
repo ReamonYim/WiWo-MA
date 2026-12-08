@@ -32,3 +32,10 @@ The source release is derived from the independently verified local
 WiWo-MA-Platform-1.0.0 archive. The file-level change record is maintained in
 `docs/release/FROZEN_SOURCE_DIFF.json`. Original research artifacts are excluded
 from this source repository and remain unchanged in the research archive.
+
+## Research snapshot through SS-NAES V3
+
+- Freeze the native Full64 system and preserve the complete propagation research lineage.
+- Document the V3 dynamic-field, coherence, performance and acceptance results.
+- Add independent RT and Torch bootstrap, portable historical replay, private archival profiles and hash-checked restoration.
+- Add a recovered-weight Full64 migration smoke and project handoff.

@@ -1,0 +1,4002 @@
+{
+  "schema": 1,
+  "missing_fields": "Null when the adjacent receipt did not specify a value.",
+  "models": [
+    {
+      "path": "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/l40-fit-v3/fourier.pt",
+      "family": "neural_sim_v3",
+      "sha256": "f67e226039fffadfad7724b4543613e032e22fb8dab306004e2fb4314e9bbbe8",
+      "bytes": 14579,
+      "architecture": null,
+      "parameters": 2378,
+      "seed": 1337,
+      "training_ids": "b13e5b0e295711684c3283350756c48344ac9bc3be5ba978c2f7ed0b02d2e7f5",
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/l40-fit-v3/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/l40-fit-v3/projector.pt",
+      "family": "neural_sim_v3",
+      "sha256": "ca4a2ef2c293c704c1370688147f82f0a9321d4f13ef300d1128e54bd23a5a89",
+      "bytes": 3639,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": "b13e5b0e295711684c3283350756c48344ac9bc3be5ba978c2f7ed0b02d2e7f5",
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/l40-fit-v3/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/l40-fit-v3/wave.pt",
+      "family": "neural_sim_v3",
+      "sha256": "8f20aacbdf23b4cfb7ef479e3a56ce621077f28b349976e20c84da392a291a8e",
+      "bytes": 10275,
+      "architecture": null,
+      "parameters": 1831,
+      "seed": 1337,
+      "training_ids": "b13e5b0e295711684c3283350756c48344ac9bc3be5ba978c2f7ed0b02d2e7f5",
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/l40-fit-v3/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/coordinate.pt",
+      "family": "neural_sim_v3",
+      "sha256": "f98a592c843895db191245c2efd904e124591feded7541a203fefc617281c1ed",
+      "bytes": 391093,
+      "architecture": null,
+      "parameters": 96281,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/cst.pt",
+      "family": "neural_sim_v3",
+      "sha256": "c74e3d67a9a0265c124f7efb7eac14f493eb818df266f35decbd45437221400d",
+      "bytes": 403407,
+      "architecture": null,
+      "parameters": 98269,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/cst_modes2.pt",
+      "family": "neural_sim_v3",
+      "sha256": "260c67d51ae1035c914c10cf36667fc8eaad218752e1aa221ca27a0a4da6be59",
+      "bytes": 373813,
+      "architecture": null,
+      "parameters": 90493,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/no_event_mask.pt",
+      "family": "neural_sim_v3",
+      "sha256": "77db066bc94d9abe92aec0be6381c629f618314fe9ac1b1a519db874c45f4074",
+      "bytes": 405043,
+      "architecture": null,
+      "parameters": 98269,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/no_fourier.pt",
+      "family": "neural_sim_v3",
+      "sha256": "66597086170920855ff7d57f8309b6cf723983377ecee9e5946043f27320f60f",
+      "bytes": 356213,
+      "architecture": null,
+      "parameters": 86551,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/no_geometry.pt",
+      "family": "neural_sim_v3",
+      "sha256": "1d9d1b718a7924e2588ab2a89316332600f55abc8ac39f5e875f503b1c4b092f",
+      "bytes": 404959,
+      "architecture": null,
+      "parameters": 98269,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/no_local.pt",
+      "family": "neural_sim_v3",
+      "sha256": "731865bd35cf9c3720be3525d8db2fa66761c55ec371e50d3ad535fc08454816",
+      "bytes": 396457,
+      "architecture": null,
+      "parameters": 96485,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/no_sobolev.pt",
+      "family": "neural_sim_v3",
+      "sha256": "771f6cb2d9360466177e62c8749d8220d0201aa1687f722fb53ef671883f0340",
+      "bytes": 404917,
+      "architecture": null,
+      "parameters": 98269,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/no_sst.pt",
+      "family": "neural_sim_v3",
+      "sha256": "21776d3f4e4056e117fca2450d6dd0fb3c33fb0c5955d2993ffab48718346af6",
+      "bytes": 402457,
+      "architecture": null,
+      "parameters": 98215,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/no_temporal.pt",
+      "family": "neural_sim_v3",
+      "sha256": "9fe946c65b32ccfc76aaa945369e13afa5d43a7e2a3cd283a3c60eab1e34db77",
+      "bytes": 404959,
+      "architecture": null,
+      "parameters": 98269,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/ufno.pt",
+      "family": "neural_sim_v3",
+      "sha256": "32b783aecdf0b4ffa40a41e7e3769b3a7cd09e426633dbebbde8e414f63b3f49",
+      "bytes": 395281,
+      "architecture": null,
+      "parameters": 96485,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/with_candidates.pt",
+      "family": "neural_sim_v3",
+      "sha256": "16fa88f4c6fd406defe12517f9556c6e0420206fe63141c08297faa269da63fe",
+      "bytes": 405127,
+      "architecture": null,
+      "parameters": 98269,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-normalization-diagnostic/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/coordinate.pt",
+      "family": "neural_sim_v3",
+      "sha256": "43e1b7a69ebd3ab25ba5456b812cca583ace6ece246b44d1b76cc1c23410a01e",
+      "bytes": 391093,
+      "architecture": null,
+      "parameters": 96281,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/cst.pt",
+      "family": "neural_sim_v3",
+      "sha256": "784ba6905385e0bf0e367fa8fe3afed137e00ed6ab2f342a09070f9c87dd3fd3",
+      "bytes": 403407,
+      "architecture": null,
+      "parameters": 98269,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/cst_modes2.pt",
+      "family": "neural_sim_v3",
+      "sha256": "2791ac3726657bb29e998e7354ac7a1dc8f687ef960b55e20d2b4e0c43607184",
+      "bytes": 373813,
+      "architecture": null,
+      "parameters": 90493,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/no_event_mask.pt",
+      "family": "neural_sim_v3",
+      "sha256": "fbb66e1a3a36ff1a9ff13ec8acfd0315480bde67a0d2f6a2915fde2097a3e8ec",
+      "bytes": 405043,
+      "architecture": null,
+      "parameters": 98269,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/no_fourier.pt",
+      "family": "neural_sim_v3",
+      "sha256": "87d0b0d84e7715e4341e15b389cee084fa7bb95f40a735682748c64edb3d7d50",
+      "bytes": 356213,
+      "architecture": null,
+      "parameters": 86551,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/no_geometry.pt",
+      "family": "neural_sim_v3",
+      "sha256": "2c19a8a90ce5a89f18cf60338300f81b76526e8203a03e2018566f392a6ac6e6",
+      "bytes": 404959,
+      "architecture": null,
+      "parameters": 98269,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/no_local.pt",
+      "family": "neural_sim_v3",
+      "sha256": "e32caeac6fce6ec00e9c01625c3f688105240ca78e59311f314ba4cdda853060",
+      "bytes": 396457,
+      "architecture": null,
+      "parameters": 96485,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/no_sobolev.pt",
+      "family": "neural_sim_v3",
+      "sha256": "5394903c0ad8d1e80761416007548e1b515e0c8c01547ad5b84101f8c30ccb08",
+      "bytes": 404917,
+      "architecture": null,
+      "parameters": 98269,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/no_sst.pt",
+      "family": "neural_sim_v3",
+      "sha256": "3c85d3b6c93a93ac4a5a22067c489d2427f4c34bb7a3c1cf8261c8e5c6fd04b9",
+      "bytes": 402457,
+      "architecture": null,
+      "parameters": 98215,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/no_temporal.pt",
+      "family": "neural_sim_v3",
+      "sha256": "6de8568d6809a4bcb2cd1a8f2f308bcf8b99c272e8a393d2400fcfa208660f79",
+      "bytes": 404959,
+      "architecture": null,
+      "parameters": 98269,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/ufno.pt",
+      "family": "neural_sim_v3",
+      "sha256": "aa38aaed72f78edf9b51058604e1bf0fe766c4280d06b463e8080dbcac3d70d4",
+      "bytes": 395281,
+      "architecture": null,
+      "parameters": 96485,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/with_candidates.pt",
+      "family": "neural_sim_v3",
+      "sha256": "42a6e0ad0b591a64dae5e0c7e29cc962ac701e82d2fed04b60d577174cecbc44",
+      "bytes": 405127,
+      "architecture": null,
+      "parameters": 98269,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/frozen.json",
+        "artifacts/neural_sim_v3/production-01/continuous-operator-v1/cpu-v1/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/full64-cpu/direct-100k/resume.pt",
+      "family": "neural_sim_v3",
+      "sha256": "9edb790757b6080fa30c05bb611db5d44c081a2095bfc9cf4ac623791483f390",
+      "bytes": 4536869,
+      "architecture": null,
+      "parameters": 141488,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/full64-cpu/direct-100k/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/full64-cpu/direct-1m/resume.pt",
+      "family": "neural_sim_v3",
+      "sha256": "e68d87f8f825c9382b6634675eecde9e5e08b1529f2787eb63f48293074f25be",
+      "bytes": 36067109,
+      "architecture": null,
+      "parameters": 1126808,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/full64-cpu/direct-1m/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/full64-cpu/proposal-1m/resume.pt",
+      "family": "neural_sim_v3",
+      "sha256": "e5c48a040042931b8ad470f1e3beb4ddf5b150ff2078e01d1740645e34608879",
+      "bytes": 31938341,
+      "architecture": null,
+      "parameters": 997777,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/full64-cpu/proposal-1m/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/full64-l40-gpu0/direct-100k/resume.pt",
+      "family": "neural_sim_v3",
+      "sha256": "ef7dedf92fdc1e98365ce01202a2d124b339cb48d7e5d2f513694e5a1d4e1873",
+      "bytes": 4537189,
+      "architecture": null,
+      "parameters": 141488,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/full64-l40-gpu0/direct-100k/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/full64-l40-gpu0/direct-1m/resume.pt",
+      "family": "neural_sim_v3",
+      "sha256": "9d9aa9f07f8bd9dbed33dcd4cb283b3ffece8cb71989183f657cde193d5aa9f5",
+      "bytes": 36067493,
+      "architecture": null,
+      "parameters": 1126808,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/full64-l40-gpu0/direct-1m/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/full64-l40-gpu0/proposal-1m/resume.pt",
+      "family": "neural_sim_v3",
+      "sha256": "aae8a5011d839d7d407f4de7fc57b0c20ef6ffa4bc522daf4a3b0619725a3e66",
+      "bytes": 31938661,
+      "architecture": null,
+      "parameters": 997777,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/full64-l40-gpu0/proposal-1m/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo/full64-fit-cpu/checkpoint.pt",
+      "family": "neural_sim_v3",
+      "sha256": "1840e04b3f628e211b7808f4784f96e8892b525815ee692ef0f468a1c4fb1ea9",
+      "bytes": 38969,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo/full64-fit-cpu-v1/checkpoint.pt",
+      "family": "neural_sim_v3",
+      "sha256": "1840e04b3f628e211b7808f4784f96e8892b525815ee692ef0f468a1c4fb1ea9",
+      "bytes": 38969,
+      "architecture": null,
+      "parameters": 4496,
+      "seed": 1337,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo/full64-fit-cpu-v1/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo/full64-fit-dense-cpu/checkpoint.pt",
+      "family": "neural_sim_v3",
+      "sha256": "fc83739ae2f0884341dca40b81edb38a069c89cec5de8aa239518d93ea2313a6",
+      "bytes": 54649,
+      "architecture": null,
+      "parameters": 6456,
+      "seed": 1337,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo/full64-fit-dense-cpu/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo/full64-fit-one-mode-cpu/checkpoint.pt",
+      "family": "neural_sim_v3",
+      "sha256": "be3debe3dee2b1f38286a5d942f5607b148901c5f7345a684c3c7a8b5d23fc93",
+      "bytes": 29561,
+      "architecture": null,
+      "parameters": 3320,
+      "seed": 1337,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo/full64-fit-one-mode-cpu/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo/full64-fit-wide-cpu/checkpoint.pt",
+      "family": "neural_sim_v3",
+      "sha256": "50ce5fbb38ef5a359c51740fafd9a6c0f70a8f32d5baa297a6e3feb3375704b6",
+      "bytes": 852025,
+      "architecture": null,
+      "parameters": 106128,
+      "seed": 1337,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo/full64-fit-wide-cpu/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo/reduced-fit-cpu/checkpoint.pt",
+      "family": "neural_sim_v3",
+      "sha256": "c52ca0de978d7c0b6151ba8385c09eab958044639fb710fccbb944963fe72eb6",
+      "bytes": 38969,
+      "architecture": null,
+      "parameters": 4496,
+      "seed": 1337,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo/reduced-fit-cpu/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo-v2/full64-learned/native.pt",
+      "family": "neural_sim_v3",
+      "sha256": "66155af8d5f374a13b3b5bd12099aa403bd33d9e3d1314b296d4f269972a54c2",
+      "bytes": 22153,
+      "architecture": null,
+      "parameters": null,
+      "seed": 1337,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo-v2/full64-learned/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo-v2/full64-learned/teacher.pt",
+      "family": "neural_sim_v3",
+      "sha256": "15478a8d467837be5f4aa679d7c3da420a7ec353a10e349a3e2b2cad1637d663",
+      "bytes": 22229,
+      "architecture": null,
+      "parameters": null,
+      "seed": 1337,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo-v2/full64-learned/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo-v2/reduced-learned/native.pt",
+      "family": "neural_sim_v3",
+      "sha256": "8a13f0d427a96ddb22560b13bba3c8101702cb88b1cc86761f6da642213ba178",
+      "bytes": 22153,
+      "architecture": null,
+      "parameters": null,
+      "seed": 1337,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo-v2/reduced-learned/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo-v2/reduced-learned/teacher.pt",
+      "family": "neural_sim_v3",
+      "sha256": "c26e9828db75817f06c74476b8449ac9d135ef50659327d0a308dce3f1b24ffa",
+      "bytes": 22229,
+      "architecture": null,
+      "parameters": null,
+      "seed": 1337,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo-v2/reduced-learned/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/direct-w22-s1701.pt",
+      "family": "neural_sim_v3",
+      "sha256": "bbb0ff50a01a18f15dedaad58682d108d50b1af843bceded6c6cb745043d5830",
+      "bytes": 7297,
+      "architecture": "direct",
+      "parameters": 1043,
+      "seed": 1701,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/direct-w22-s1709.pt",
+      "family": "neural_sim_v3",
+      "sha256": "1a36c87937ad68265e52cddf205cb5d01bbd49ef03841fbcef27135e5802ac10",
+      "bytes": 7297,
+      "architecture": "direct",
+      "parameters": 1043,
+      "seed": 1709,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/direct-w304-s1701.pt",
+      "family": "neural_sim_v3",
+      "sha256": "beef79d33bc60e08e38996b1f2dd6440f19c6edde1ae8dce79c70eab5c380b21",
+      "bytes": 403341,
+      "architecture": "direct",
+      "parameters": 100025,
+      "seed": 1701,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/direct-w304-s1709.pt",
+      "family": "neural_sim_v3",
+      "sha256": "4b5eb3c92861fa59edb9c4e21e7293e4a064ec7ac54db0bdc1f6474bcb5fcb2a",
+      "bytes": 403341,
+      "architecture": "direct",
+      "parameters": 100025,
+      "seed": 1709,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/direct-w88-s1701.pt",
+      "family": "neural_sim_v3",
+      "sha256": "1b3d80fadb84589e8e389138a0f5868190e7970395ef1e570b648f2ce4429ff0",
+      "bytes": 42945,
+      "architecture": "direct",
+      "parameters": 9953,
+      "seed": 1701,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/direct-w88-s1709.pt",
+      "family": "neural_sim_v3",
+      "sha256": "307ffe26e862eaa6c6d39d992228017755eee9da6131897e6af6ef2da883b8d4",
+      "bytes": 42945,
+      "architecture": "direct",
+      "parameters": 9953,
+      "seed": 1709,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/jones-w22-s1701.pt",
+      "family": "neural_sim_v3",
+      "sha256": "4aa1d05becade430c6420a40abb8d7ed1b49175f8881f4d1bc4f69caf62cc6f9",
+      "bytes": 7285,
+      "architecture": "jones",
+      "parameters": 1043,
+      "seed": 1701,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/jones-w22-s1709.pt",
+      "family": "neural_sim_v3",
+      "sha256": "4d4738c3a18ececaecab256e7211b14d0ec1b5d12d5451b003f980e31d913389",
+      "bytes": 7285,
+      "architecture": "jones",
+      "parameters": 1043,
+      "seed": 1709,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/jones-w304-s1701.pt",
+      "family": "neural_sim_v3",
+      "sha256": "18d9f996ddd664d05a3954a4bfd9bdd93b523d5769fd90ab6e639648b65e835f",
+      "bytes": 403329,
+      "architecture": "jones",
+      "parameters": 100025,
+      "seed": 1701,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/jones-w304-s1709.pt",
+      "family": "neural_sim_v3",
+      "sha256": "e287655395ce29ead1684fdbebd1e3c8ba613bc64a9e0f3ca8ebabe92178db41",
+      "bytes": 403329,
+      "architecture": "jones",
+      "parameters": 100025,
+      "seed": 1709,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/jones-w88-s1701.pt",
+      "family": "neural_sim_v3",
+      "sha256": "f13e9fc7b8b5abdd41b1f2ca415ab974fafd8f3e0d7aba5df932a66455dd12d0",
+      "bytes": 42933,
+      "architecture": "jones",
+      "parameters": 9953,
+      "seed": 1701,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/jones-w88-s1709.pt",
+      "family": "neural_sim_v3",
+      "sha256": "7cc9fc309a8afcd2ac45d89fe5e09bc93891d78844dc67e04a3a8092d551ca6c",
+      "bytes": 42933,
+      "architecture": "jones",
+      "parameters": 9953,
+      "seed": 1709,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-144/results/cpu-v1-incomplete-attempt/jones-w22-s1701.pt",
+      "family": "neural_sim_v3",
+      "sha256": "03ec251a46a7b008d46fd8c28d9eb714b4c34f54aec6aa8e48d7339becf1edcd",
+      "bytes": 7285,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-propagation-support-v4/models/data/best.pt",
+      "family": "neural_sim_v3",
+      "sha256": "27b5acfbdecae12a0c5cbf844d176d0fa33522b3f8d7d52e0b63f7cb86d0df13",
+      "bytes": 22627,
+      "architecture": null,
+      "parameters": 4929,
+      "seed": 1337,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/dynamic-propagation-support-v4/models/data/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-propagation-support-v4/models/physical/best.pt",
+      "family": "neural_sim_v3",
+      "sha256": "3b987f3fcb9ba357369f5e84ebe97e468e8c6762f9d395258057e58dd5eb7e7f",
+      "bytes": 23779,
+      "architecture": null,
+      "parameters": 5217,
+      "seed": 1337,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/dynamic-propagation-support-v4/models/physical/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-propagation-support-v4/survival.pt",
+      "family": "neural_sim_v3",
+      "sha256": "ccc2ec902589c23f0869ee1e2a9ef726737c1ed89dd4f1526648bbcb2d6f89ef",
+      "bytes": 24283,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261203T160634Z/fourier.pt",
+      "family": "neural_sim_v3",
+      "sha256": "1d03e847978658d1708fc634878810c84aa1258c3189fb1e6a826d060a837b95",
+      "bytes": 108243,
+      "architecture": null,
+      "parameters": 7397,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261203T160634Z/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261203T160634Z/physics.pt",
+      "family": "neural_sim_v3",
+      "sha256": "d37d607c4614447ef641f476c49fbf70b907caad3dbb6b05d7536334a7105c74",
+      "bytes": 88941,
+      "architecture": null,
+      "parameters": 6808,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261203T160634Z/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261204T054320Z/fourier.pt",
+      "family": "neural_sim_v3",
+      "sha256": "0035c078f742d0e6c41110533584f950327225d487e731f50d4d52949c5998a0",
+      "bytes": 108243,
+      "architecture": null,
+      "parameters": 7397,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261204T054320Z/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261204T054320Z/physics.pt",
+      "family": "neural_sim_v3",
+      "sha256": "d37d607c4614447ef641f476c49fbf70b907caad3dbb6b05d7536334a7105c74",
+      "bytes": 88941,
+      "architecture": null,
+      "parameters": 6808,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261204T054320Z/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261204T055216Z/fourier.pt",
+      "family": "neural_sim_v3",
+      "sha256": "61916e1e5dd52bd201aef4aac91b981354e4af54fc5becca674fffec5f05a79e",
+      "bytes": 108243,
+      "architecture": null,
+      "parameters": 7397,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261204T055216Z/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261204T055216Z/physics.pt",
+      "family": "neural_sim_v3",
+      "sha256": "d37d607c4614447ef641f476c49fbf70b907caad3dbb6b05d7536334a7105c74",
+      "bytes": 88941,
+      "architecture": null,
+      "parameters": 6808,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261204T055216Z/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": null,
+      "output_shape": null,
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/dynamic-additive/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "3e89599aa782ac7b6959fcf0a389bad2f0dc443da60f391dc5940062123f4463",
+      "bytes": 3452149,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/dynamic-additive/resume.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "07c50b9085bde94486ea5d7d0799852f7fe90a063b98345963b0f8afd38df7ad",
+      "bytes": 263505,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/dynamic-coordinate/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "4300f3626ff8f47600b1af761f5225802a56c93ec13d8128f2512160d82f51a8",
+      "bytes": 3469493,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/dynamic-coordinate/resume.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "c418f86cc24a873bef4219278b42b74b128466ee6ab3091b49a8063fefdbe000",
+      "bytes": 332625,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/dynamic-local-modal/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "eeca35bb984739a5ec0df63cd3ab6b8c8efde7e1ab1370cc343961f3a331b25a",
+      "bytes": 7273589,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/dynamic-modal/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "dbde9787de98cfef419fef68f58443cc06c8c97bc2dc4b26d743b705a5e2b6c9",
+      "bytes": 3387061,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/dynamic-physical/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "0c8aaf40374e04a7754352df61a306a6a1f0f4a23a4d442bd0cf3b51e53f1b56",
+      "bytes": 3452149,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/dynamic-physical/deployment.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "1ceb719bea775bc5ca7b8f0e38a642a164c47898196b4001bc9ff43d39110e39",
+      "bytes": 467893,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/dynamic-physical/resume.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "fa3ba301a429ed3d96268b61f963ee608b37dc74be90e97e23d188576d383606",
+      "bytes": 263505,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/dynamic-physical-seed1337/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "8e57e1ec8e80066e76c00690fdea9d146a5dba79df1fdeabc946da469772ff94",
+      "bytes": 3452149,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/dynamic-physical-seed1337/resume.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "75ee221b64d3329c8cad4a0cfffa36cc69a6d202d82e32c3cfd463c849e7d2d5",
+      "bytes": 263505,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/dynamic-static_only/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "916dfda823e3e0c6fb6447a40d0f612c73f23771f840354a465d398b8ad1d541",
+      "bytes": 3452149,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/dynamic-static_only/resume.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "6d814a62554f1da684aaa79a29dadf2116fab80d6332a9732d446686eb229b31",
+      "bytes": 263505,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/initial-dynamic-physical/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "a3df77d563463d502c7f13868967087cd0733feef67f819bf61bbc2cfa61171a",
+      "bytes": 3451317,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/initial-dynamic-physical/resume.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "006b6524b8d0f108f6faf8da561bd44d52a8138df9f1ef10fbe410ee6e45f742",
+      "bytes": 262609,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-coordinate/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "cf4cb00e0995bf573ba51b3cc59b5836b7d4954d0c1b1412bae8920b09577ea6",
+      "bytes": 8012469,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-coordinate/resume.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "2c4ae3e4e825db6a111151738ffbc07fcc4edbd56c705d278c7696dd730250a8",
+      "bytes": 324433,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-frozen_phase/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "15457e16a978d4692736e04f1491c9eae7befda87a9edbf931e206d7b9a1e778",
+      "bytes": 7993077,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-frozen_phase/resume.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "2d5a92264a0a4e60753826932386abaa79e7ed9267bc12256f08f3f7b8cdd714",
+      "bytes": 247121,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-idw/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "298bbda29d0669a7d13a1662dce84e26a50964200c1c717994ab07430304c2bb",
+      "bytes": 7932085,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-local-modal/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "cf3b45f8ac8be14ff43e065fa1b35adf8a0e09068b3d1e8f78cd521d78ae523d",
+      "bytes": 14030453,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-modal/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "6622a5eb84729a3b62a63ff5a3d14e95801ab78d895f5eeaaae9e2d2164e8cbc",
+      "bytes": 7932085,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-multiscale/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "2056c9ba4e8bb11ea940a0c66808406fdcb7b753a092093ade13c7b5be41156f",
+      "bytes": 8021685,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-multiscale/resume.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "59cc8bd1eedc908f90ca2e003dfa6f809b1ff08af9904f0fd30c355a9b43150f",
+      "bytes": 361297,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-physical/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "0e3092d7a0f1ef7ca18fd978496e003744b29c0f9525dc44c5c7d543b0dedf4b",
+      "bytes": 7993077,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-physical/deployment.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "97fc6a497d35ebd1578d2d464a7d198c80d56aad55db66ce0879761a308b9bc7",
+      "bytes": 585141,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-physical/resume.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "20b11f985ea437115b2c1d6be397fe8571eeabbcc11b91d22b0c740537ef690b",
+      "bytes": 247121,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-physical-2/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "6358c41d375863bed2383c1ff492ff6a43b08c5486f751e780679801ba7d4e3b",
+      "bytes": 2875061,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-physical-2/resume.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "9028c3cc4bcf942c4074255866f1893d2cc114a49a3ed83f314a00afc751ed0b",
+      "bytes": 234577,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-physical-8-g2/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "7781b3e32962853ceb87b298d5e1bd2d6428c612a202e7024cfa52aa1a280c26",
+      "bytes": 3448053,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-physical-8-g2/resume.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "d007b1eaaae9e936aaeb1583589e42d8d2d82262de687380adeaab5c920dda9c",
+      "bytes": 247121,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-physical-seed1337/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "1a8364ee7f1c80a22f8b7854adbc0c4fa143ad1934a23436c337be665ce235b1",
+      "bytes": 7993077,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-physical-seed1337/resume.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "15744752c88ff2b4e01870dbade6dfc8e0e8b91b48390c9cf6a304ef5ccd0329",
+      "bytes": 247121,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-physical_no_delta/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "e0f5aaefda3f66dae2e59fc757d68a7c41356c7dd6fb27a836a98182eb7a2c52",
+      "bytes": 7993077,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-physical_no_delta/resume.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "8e400a2646f9142b02fffd9a38c3d594dfc979f3ce36ad716417645d40598929",
+      "bytes": 247121,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-physical_no_support/checkpoint.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "771ff49761f1af98f2365c80ee8e930f3822d85c19e4c95d47a25b5c39bceeb8",
+      "bytes": 7993077,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v1/static-physical_no_support/resume.pt",
+      "family": "neural_wireless_environment_v1",
+      "sha256": "52356a38e8ef220173648f5d96ed98cbaf7fbad07862b8d142fd1732cdc5f3e0",
+      "bytes": 247121,
+      "architecture": null,
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v2/model-additive/frozen.pt",
+      "family": "neural_wireless_environment_v2",
+      "sha256": "77343da31aa4f580e13b723f7e31cb56181ca1d853639c6b2e24d23b902ccf41",
+      "bytes": 21793569,
+      "architecture": "additive",
+      "parameters": 28402,
+      "seed": 2042,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v2/model-additive/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v2/dynamic-compositional-neural-wireless-field-v2.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v2/model-closed/frozen.pt",
+      "family": "neural_wireless_environment_v2",
+      "sha256": "15f7aa41006a2e50e665e3912e27c04757c79d245c90685795bf562c1cc887d4",
+      "bytes": 21675217,
+      "architecture": "closed",
+      "parameters": 0,
+      "seed": 2042,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v2/model-closed/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v2/dynamic-compositional-neural-wireless-field-v2.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v2/model-composed/frozen.pt",
+      "family": "neural_wireless_environment_v2",
+      "sha256": "496eb70adb7048ab39ba1fc63ffae466b14fe463c29772949e61fdce3d173f47",
+      "bytes": 21700585,
+      "architecture": "composed",
+      "parameters": 5285,
+      "seed": 2042,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v2/model-composed/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v2/dynamic-compositional-neural-wireless-field-v2.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v2/model-composed-4/frozen.pt",
+      "family": "neural_wireless_environment_v2",
+      "sha256": "56b49b470d804358fa16dfa03f9047230d715564c9e413ec037a2e8438a1bcc4",
+      "bytes": 12682665,
+      "architecture": "composed",
+      "parameters": 5285,
+      "seed": 2042,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v2/model-composed-4/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v2/dynamic-compositional-neural-wireless-field-v2.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v2/model-composed-7/frozen.pt",
+      "family": "neural_wireless_environment_v2",
+      "sha256": "34853b92246f82f154d5de5ce7d30f29804fbc8f5881c4deb4b116a7e7a854fa",
+      "bytes": 17191593,
+      "architecture": "composed",
+      "parameters": 5285,
+      "seed": 2042,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v2/model-composed-7/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v2/dynamic-compositional-neural-wireless-field-v2.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v2/model-direct/frozen.pt",
+      "family": "neural_wireless_environment_v2",
+      "sha256": "3e1f935146d7fe964e25a4b06aaf2c5a467e7438b8eebc1a5e25a6b656d394ed",
+      "bytes": 21776697,
+      "architecture": "direct",
+      "parameters": 24608,
+      "seed": 2042,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v2/model-direct/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v2/dynamic-compositional-neural-wireless-field-v2.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v2/model-local/frozen.pt",
+      "family": "neural_wireless_environment_v2",
+      "sha256": "280accfc64c4e0e2c3252fabe80d2954b6fe99385c28fb69ca23ffc857465daf",
+      "bytes": 21675281,
+      "architecture": "local",
+      "parameters": 0,
+      "seed": 2042,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v2/model-local/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v2/dynamic-compositional-neural-wireless-field-v2.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v2/model-visibility/frozen.pt",
+      "family": "neural_wireless_environment_v2",
+      "sha256": "6de77e7b09650b2b8f1b13632f68b2a8d0625c713ff843fbf132c703a11ad3dc",
+      "bytes": 21700521,
+      "architecture": "visibility",
+      "parameters": 5285,
+      "seed": 2042,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v2/model-visibility/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v2/dynamic-compositional-neural-wireless-field-v2.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v3/model-box/frozen.pt",
+      "family": "neural_wireless_environment_v3",
+      "sha256": "05032f3faadecc067e1eb05003c853b5ae0898e6c2ec8890bccc2b8a54d5f594",
+      "bytes": 8856845,
+      "architecture": "box",
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v3/model-box/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v3/certified-dynamic-field-learning.md"
+      ],
+      "entry": "scripts/setup/wiwo smoke",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v3/model-high/frozen.pt",
+      "family": "neural_wireless_environment_v3",
+      "sha256": "74c0426cac89f50c6ce88c6e114457d8699dd37894cdf040ae71e0d05f791b8c",
+      "bytes": 8871605,
+      "architecture": "high",
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v3/model-high/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v3/certified-dynamic-field-learning.md"
+      ],
+      "entry": "scripts/setup/wiwo smoke",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v3/model-learn/frozen.pt",
+      "family": "neural_wireless_environment_v3",
+      "sha256": "0fed645a058dab6bef4db7078ef444477c27376cd94657a7d04e04915445856e",
+      "bytes": 8871605,
+      "architecture": "learn",
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v3/model-learn/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v3/certified-dynamic-field-learning.md"
+      ],
+      "entry": "scripts/setup/wiwo smoke",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v3/model-learn-10/frozen.pt",
+      "family": "neural_wireless_environment_v3",
+      "sha256": "276b88c62fb49457dd71737b726ab6472833ddbaf282ad58d6b473312ac436aa",
+      "bytes": 6657705,
+      "architecture": "learn",
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v3/model-learn-10/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v3/certified-dynamic-field-learning.md"
+      ],
+      "entry": "scripts/setup/wiwo smoke",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v3/model-learn-16/frozen.pt",
+      "family": "neural_wireless_environment_v3",
+      "sha256": "97857f38479f73160475852eddbd54ae1b1c30f91a9d68d3144ed68c16b01042",
+      "bytes": 8871541,
+      "architecture": "learn",
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v3/model-learn-16/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v3/certified-dynamic-field-learning.md"
+      ],
+      "entry": "scripts/setup/wiwo smoke",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v3/model-local/frozen.pt",
+      "family": "neural_wireless_environment_v3",
+      "sha256": "7e3cb68dbd2aba16c03a3da56158d1e467a3352793c205643e6f5f30c916fc23",
+      "bytes": 41925965,
+      "architecture": "local",
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v3/model-local/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v3/certified-dynamic-field-learning.md"
+      ],
+      "entry": "scripts/setup/wiwo smoke",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v3/model-mesh/frozen.pt",
+      "family": "neural_wireless_environment_v3",
+      "sha256": "6fd26cdcbafcb272b4e0219444319471cc677fd1b65df57c4cd76649908299c8",
+      "bytes": 8856845,
+      "architecture": "mesh",
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v3/model-mesh/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v3/certified-dynamic-field-learning.md"
+      ],
+      "entry": "scripts/setup/wiwo smoke",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v3/model-v2/frozen.pt",
+      "family": "neural_wireless_environment_v3",
+      "sha256": "3563cb5d4f45271db48e9f76684c4628726da2bc3fc97a46e027dccf83b5a0c7",
+      "bytes": 8882213,
+      "architecture": "v2",
+      "parameters": null,
+      "seed": null,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v3/model-v2/fit.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v3/certified-dynamic-field-learning.md"
+      ],
+      "entry": "scripts/setup/wiwo smoke",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/neural_wireless_environment_v4/fit/field.pt",
+      "family": "neural_wireless_environment_v4",
+      "sha256": "707409cfe879845360251581954f303b83000cfa06887057df733fba87b4f9fe",
+      "bytes": 524215,
+      "architecture": null,
+      "parameters": null,
+      "seed": 64042,
+      "training_ids": {
+        "raw": [
+          {
+            "epoch": 1,
+            "loss": 33.81073663325029,
+            "seconds": 0.7350555201992393
+          },
+          {
+            "epoch": 2,
+            "loss": 31.747223321447866,
+            "seconds": 0.11531811393797398
+          },
+          {
+            "epoch": 3,
+            "loss": 30.074225575925084,
+            "seconds": 0.11716520506888628
+          },
+          {
+            "epoch": 4,
+            "loss": 27.973276760661975,
+            "seconds": 0.11515592131763697
+          },
+          {
+            "epoch": 5,
+            "loss": 27.242126167596627,
+            "seconds": 0.1149207754060626
+          },
+          {
+            "epoch": 6,
+            "loss": 23.775554961835343,
+            "seconds": 0.11512928921729326
+          },
+          {
+            "epoch": 7,
+            "loss": 22.695018790041406,
+            "seconds": 0.11495385225862265
+          },
+          {
+            "epoch": 8,
+            "loss": 20.425105401625235,
+            "seconds": 0.11482647992670536
+          },
+          {
+            "epoch": 9,
+            "loss": 19.92585983717193,
+            "seconds": 0.11508733872324228
+          },
+          {
+            "epoch": 10,
+            "loss": 18.600829764579732,
+            "seconds": 0.11503922566771507
+          },
+          {
+            "epoch": 11,
+            "loss": 18.168503885467846,
+            "seconds": 0.11511468514800072
+          },
+          {
+            "epoch": 12,
+            "loss": 17.708395027865965,
+            "seconds": 0.11504518520087004
+          },
+          {
+            "epoch": 13,
+            "loss": 17.494842469071347,
+            "seconds": 0.11514032445847988
+          },
+          {
+            "epoch": 14,
+            "loss": 17.176065277308226,
+            "seconds": 0.1150995446369052
+          },
+          {
+            "epoch": 15,
+            "loss": 17.14428346293668,
+            "seconds": 0.11546422448009253
+          },
+          {
+            "epoch": 16,
+            "loss": 17.17157110509773,
+            "seconds": 0.11538765300065279
+          },
+          {
+            "epoch": 17,
+            "loss": 16.87663245946169,
+            "seconds": 0.11800270341336727
+          },
+          {
+            "epoch": 18,
+            "loss": 16.781633869434398,
+            "seconds": 0.11532396823167801
+          },
+          {
+            "epoch": 19,
+            "loss": 16.74295577282707,
+            "seconds": 0.11512562353163958
+          },
+          {
+            "epoch": 20,
+            "loss": 16.648075534030795,
+            "seconds": 0.11521593201905489
+          },
+          {
+            "epoch": 21,
+            "loss": 16.614103836317856,
+            "seconds": 0.11514207907021046
+          },
+          {
+            "epoch": 22,
+            "loss": 16.58017076055209,
+            "seconds": 0.11520793754607439
+          },
+          {
+            "epoch": 23,
+            "loss": 16.551535677164793,
+            "seconds": 0.11523081082850695
+          },
+          {
+            "epoch": 24,
+            "loss": 16.52164431971808,
+            "seconds": 0.11568557750433683
+          },
+          {
+            "epoch": 25,
+            "loss": 16.498712007577222,
+            "seconds": 0.11543950717896223
+          },
+          {
+            "epoch": 26,
+            "loss": 16.47660559291641,
+            "seconds": 0.11522577423602343
+          },
+          {
+            "epoch": 27,
+            "loss": 16.463332754249375,
+            "seconds": 0.11541378777474165
+          },
+          {
+            "epoch": 28,
+            "loss": 16.447831448167562,
+            "seconds": 0.11545176524668932
+          },
+          {
+            "epoch": 29,
+            "loss": 16.442281952748697,
+            "seconds": 0.11525506898760796
+          },
+          {
+            "epoch": 30,
+            "loss": 16.41932894103229,
+            "seconds": 0.11509866919368505
+          }
+        ],
+        "cert": [
+          {
+            "epoch": 1,
+            "loss": 33.656091726821614,
+            "seconds": 0.1155230300500989
+          },
+          {
+            "epoch": 2,
+            "loss": 31.727678581058473,
+            "seconds": 0.11539545375853777
+          },
+          {
+            "epoch": 3,
+            "loss": 30.12004206510028,
+            "seconds": 0.11525247059762478
+          },
+          {
+            "epoch": 4,
+            "loss": 28.1281476856675,
+            "seconds": 0.11524675693362951
+          },
+          {
+            "epoch": 5,
+            "loss": 27.434087986281764,
+            "seconds": 0.11495478078722954
+          },
+          {
+            "epoch": 6,
+            "loss": 24.117368103936315,
+            "seconds": 0.11519533675163984
+          },
+          {
+            "epoch": 7,
+            "loss": 23.03846068183581,
+            "seconds": 0.11511923186480999
+          },
+          {
+            "epoch": 8,
+            "loss": 20.76701353242,
+            "seconds": 0.11525028478354216
+          },
+          {
+            "epoch": 9,
+            "loss": 20.22638462608059,
+            "seconds": 0.11534490436315536
+          },
+          {
+            "epoch": 10,
+            "loss": 18.888874319071572,
+            "seconds": 0.11514993198215961
+          },
+          {
+            "epoch": 11,
+            "loss": 18.361715484410524,
+            "seconds": 0.1152028739452362
+          },
+          {
+            "epoch": 12,
+            "loss": 17.817804314816993,
+            "seconds": 0.11493865214288235
+          },
+          {
+            "epoch": 13,
+            "loss": 17.569377748916548,
+            "seconds": 0.11620842386037111
+          },
+          {
+            "epoch": 14,
+            "loss": 17.235540688037872,
+            "seconds": 0.11557420343160629
+          },
+          {
+            "epoch": 15,
+            "loss": 17.214656244342525,
+            "seconds": 0.1149474298581481
+          },
+          {
+            "epoch": 16,
+            "loss": 16.998824950307608,
+            "seconds": 0.11506031081080437
+          },
+          {
+            "epoch": 17,
+            "loss": 16.869841311126947,
+            "seconds": 0.1150133591145277
+          },
+          {
+            "epoch": 18,
+            "loss": 16.82801460909347,
+            "seconds": 0.11496036313474178
+          },
+          {
+            "epoch": 19,
+            "loss": 16.76087809478243,
+            "seconds": 0.11541874893009663
+          },
+          {
+            "epoch": 20,
+            "loss": 16.68508833212157,
+            "seconds": 0.11525247246026993
+          },
+          {
+            "epoch": 21,
+            "loss": 16.656793124973774,
+            "seconds": 0.11538094468414783
+          },
+          {
+            "epoch": 22,
+            "loss": 16.64492652192712,
+            "seconds": 0.11498691141605377
+          },
+          {
+            "epoch": 23,
+            "loss": 16.660364657640457,
+            "seconds": 0.11506231036037207
+          },
+          {
+            "epoch": 24,
+            "loss": 16.65144018890957,
+            "seconds": 0.1149694761261344
+          },
+          {
+            "epoch": 25,
+            "loss": 16.5952949381123,
+            "seconds": 0.11496459785848856
+          },
+          {
+            "epoch": 26,
+            "loss": 16.55091524558763,
+            "seconds": 0.1149210724979639
+          },
+          {
+            "epoch": 27,
+            "loss": 16.509980857372284,
+            "seconds": 0.11489291489124298
+          },
+          {
+            "epoch": 28,
+            "loss": 16.479258708655834,
+            "seconds": 0.11502633057534695
+          },
+          {
+            "epoch": 29,
+            "loss": 16.47361911336581,
+            "seconds": 0.12062071915715933
+          },
+          {
+            "epoch": 30,
+            "loss": 16.448557515939076,
+            "seconds": 0.11522355768829584
+          }
+        ]
+      },
+      "associated_configuration": [
+        "artifacts/neural_wireless_environment_v4/fit/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/neural_wireless_environment_v4/continuous-spatial-certified-actor-field.md"
+      ],
+      "entry": "docs/neural-operators.md",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v1/fit/episodes-12/weights.pt",
+      "family": "scene_specific_action_evolution_v1",
+      "sha256": "1df0797f97c74bac782cad20391e54975222b1a5f6ba5d6cf2d4f34f9de59b18",
+      "bytes": 68239,
+      "architecture": null,
+      "parameters": null,
+      "seed": 6721,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v1/fit/episodes-12/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v1/scene-specific-neural-action-evolution-simulator.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v1",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v1/fit/episodes-4/weights.pt",
+      "family": "scene_specific_action_evolution_v1",
+      "sha256": "b44e20b06aeb1496b9f53925381a41f9efad3da2b2e7587447d684db1712b908",
+      "bytes": 68047,
+      "architecture": null,
+      "parameters": null,
+      "seed": 6721,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v1/fit/episodes-4/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v1/scene-specific-neural-action-evolution-simulator.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v1",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v1/fit/episodes-8/weights.pt",
+      "family": "scene_specific_action_evolution_v1",
+      "sha256": "562444c9026d57c29856222a568f611ede2aa3e8ffe516a098c4d933476a55be",
+      "bytes": 68111,
+      "architecture": null,
+      "parameters": null,
+      "seed": 6721,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v1/fit/episodes-8/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v1/scene-specific-neural-action-evolution-simulator.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v1",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v1/fit-smoke/episodes-2/weights.pt",
+      "family": "scene_specific_action_evolution_v1",
+      "sha256": "9d9ce024ec9f99d2944e3e905e5e5abcecd7f3799bc4b3e73ec5059f3f104668",
+      "bytes": 68047,
+      "architecture": null,
+      "parameters": null,
+      "seed": 6721,
+      "training_ids": null,
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v1/fit-smoke/episodes-2/fit.json"
+      ],
+      "recorded_in_frozen_receipt": false,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v1/scene-specific-neural-action-evolution-simulator.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v1",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v2/fit/combined-joint-2.pt",
+      "family": "scene_specific_action_evolution_v2",
+      "sha256": "a3c18f8b77f469bff5d1e42af9aa1f751641006ccf242b6d70d8696a35adc3b4",
+      "bytes": 5899,
+      "architecture": "combined",
+      "parameters": 532,
+      "seed": 9782,
+      "training_ids": [
+        "event-00-0",
+        "event-00-1"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v2/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v2/cross-action-certified-dynamic-field-v2.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v2",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v2/fit/combined-joint-4.pt",
+      "family": "scene_specific_action_evolution_v2",
+      "sha256": "8020c693d511d7205001f1974f5a1eb0f250c0815412c10b62ef07ecb49b353b",
+      "bytes": 5899,
+      "architecture": "combined",
+      "parameters": 532,
+      "seed": 9782,
+      "training_ids": [
+        "event-00-0",
+        "event-00-1",
+        "event-01-0",
+        "event-01-1"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v2/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v2/cross-action-certified-dynamic-field-v2.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v2",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v2/fit/link-raw-2.pt",
+      "family": "scene_specific_action_evolution_v2",
+      "sha256": "6e159a5330e3eac7babe16f93a1bc8b4ad8597bdd00fa945c160b7d81633ff7a",
+      "bytes": 3579,
+      "architecture": "link",
+      "parameters": 266,
+      "seed": 9782,
+      "training_ids": [
+        "event-00-0",
+        "event-00-1"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v2/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v2/cross-action-certified-dynamic-field-v2.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v2",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v2/fit/link-raw-4.pt",
+      "family": "scene_specific_action_evolution_v2",
+      "sha256": "0454005dd07948bf7442c73b7b9405ec9caff6bf6c418d51896bef68aa100859",
+      "bytes": 3579,
+      "architecture": "link",
+      "parameters": 266,
+      "seed": 9782,
+      "training_ids": [
+        "event-00-0",
+        "event-00-1",
+        "event-01-0",
+        "event-01-1"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v2/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v2/cross-action-certified-dynamic-field-v2.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v2",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v2/fit/mode-certified-2.pt",
+      "family": "scene_specific_action_evolution_v2",
+      "sha256": "42d573a77314e79cc5a220ad107bc415e203f6e975c032b9171def912ab02189",
+      "bytes": 3703,
+      "architecture": "mode",
+      "parameters": 266,
+      "seed": 9782,
+      "training_ids": [
+        "event-00-0",
+        "event-00-1"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v2/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v2/cross-action-certified-dynamic-field-v2.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v2",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v2/fit/mode-certified-4.pt",
+      "family": "scene_specific_action_evolution_v2",
+      "sha256": "e67909445edda0aec6302a16e5b321c532066fae446eb88559315c92be1811e8",
+      "bytes": 3703,
+      "architecture": "mode",
+      "parameters": 266,
+      "seed": 9782,
+      "training_ids": [
+        "event-00-0",
+        "event-00-1",
+        "event-01-0",
+        "event-01-1"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v2/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v2/cross-action-certified-dynamic-field-v2.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v2",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v2/fit/mode-raw-2.pt",
+      "family": "scene_specific_action_evolution_v2",
+      "sha256": "baa57ce286603d15a08fdb16b59de47203485828ad93d67f2596b6816a9af51a",
+      "bytes": 3579,
+      "architecture": "mode",
+      "parameters": 266,
+      "seed": 9782,
+      "training_ids": [
+        "event-00-0",
+        "event-00-1"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v2/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v2/cross-action-certified-dynamic-field-v2.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v2",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v2/fit/mode-raw-4.pt",
+      "family": "scene_specific_action_evolution_v2",
+      "sha256": "238b71191fc375addee5ef8fbafd49208343c0de4b11dafbb413f4a555774723",
+      "bytes": 3579,
+      "architecture": "mode",
+      "parameters": 266,
+      "seed": 9782,
+      "training_ids": [
+        "event-00-0",
+        "event-00-1",
+        "event-01-0",
+        "event-01-1"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v2/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v2/cross-action-certified-dynamic-field-v2.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v2",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v3/fit/coefficient-12-joint-4.pt",
+      "family": "scene_specific_action_evolution_v3",
+      "sha256": "d8fac207645550f0e363ae4fe82221135f1876e8a4a5593062987b886d5cdf07",
+      "bytes": 4553,
+      "architecture": "coefficient",
+      "parameters": 326,
+      "seed": 8704,
+      "training_ids": [
+        "episode-00",
+        "episode-01",
+        "episode-10",
+        "episode-11"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v3/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v3/occlusion-recovery-coherent-field-v3.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v3",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v3/fit/coefficient-32-certified-4.pt",
+      "family": "scene_specific_action_evolution_v3",
+      "sha256": "85978871f16a7263f77a9645f45da3649dc538539ba07997bc1e75b49e5fcb6c",
+      "bytes": 9465,
+      "architecture": "coefficient",
+      "parameters": 1506,
+      "seed": 8704,
+      "training_ids": [
+        "episode-00",
+        "episode-01",
+        "episode-10",
+        "episode-11"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v3/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v3/occlusion-recovery-coherent-field-v3.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v3",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v3/fit/coefficient-32-joint-2.pt",
+      "family": "scene_specific_action_evolution_v3",
+      "sha256": "8492dda1825ae02629eb9bb74a0496a1e2b6a98f90c950c2a6c42634330ec9ed",
+      "bytes": 9417,
+      "architecture": "coefficient",
+      "parameters": 1506,
+      "seed": 8704,
+      "training_ids": [
+        "episode-00",
+        "episode-01",
+        "episode-10",
+        "episode-11"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v3/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v3/occlusion-recovery-coherent-field-v3.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v3",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v3/fit/coefficient-32-joint-4.pt",
+      "family": "scene_specific_action_evolution_v3",
+      "sha256": "d96c885d2def72e64ac07699b3b393665ca7fb210abeb37feba3f47229848125",
+      "bytes": 9417,
+      "architecture": "coefficient",
+      "parameters": 1506,
+      "seed": 8704,
+      "training_ids": [
+        "episode-00",
+        "episode-01",
+        "episode-10",
+        "episode-11"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v3/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v3/occlusion-recovery-coherent-field-v3.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v3",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v3/fit/coefficient-32-raw-4.pt",
+      "family": "scene_specific_action_evolution_v3",
+      "sha256": "9de8b1519d2adbfdf3b26670629ddc75df73da6a704380dcf75f5bc909ef7635",
+      "bytes": 9329,
+      "architecture": "coefficient",
+      "parameters": 1506,
+      "seed": 8704,
+      "training_ids": [
+        "episode-00",
+        "episode-01",
+        "episode-10",
+        "episode-11"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v3/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v3/occlusion-recovery-coherent-field-v3.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v3",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v3/fit/coefficient-80-joint-4.pt",
+      "family": "scene_specific_action_evolution_v3",
+      "sha256": "e7f7cf208997c5aa5852861b2fc568d65d874bf0b7ffab2bc83703b15ab47279",
+      "bytes": 33801,
+      "architecture": "coefficient",
+      "parameters": 7602,
+      "seed": 8704,
+      "training_ids": [
+        "episode-00",
+        "episode-01",
+        "episode-10",
+        "episode-11"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v3/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v3/occlusion-recovery-coherent-field-v3.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v3",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v3/fit/dynamic-32-joint-4.pt",
+      "family": "scene_specific_action_evolution_v3",
+      "sha256": "c3a84ab808f7d1fbe88a3dbba231654fbcea623fce904cc8092e2dee515d3611",
+      "bytes": 9433,
+      "architecture": "dynamic",
+      "parameters": 1538,
+      "seed": 8704,
+      "training_ids": [
+        "episode-00",
+        "episode-01",
+        "episode-10",
+        "episode-11"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v3/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v3/occlusion-recovery-coherent-field-v3.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v3",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v3/fit/full-32-raw-4.pt",
+      "family": "scene_specific_action_evolution_v3",
+      "sha256": "06c8426bce75586a0de8c8568302fd518c29fd65252fe920630ace70edbc3f86",
+      "bytes": 9373,
+      "architecture": "full",
+      "parameters": 1538,
+      "seed": 8704,
+      "training_ids": [
+        "episode-00",
+        "episode-01",
+        "episode-10",
+        "episode-11"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v3/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v3/occlusion-recovery-coherent-field-v3.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v3",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    },
+    {
+      "path": "artifacts/scene_specific_action_evolution_v3/fit/proposal-32-certified-4.pt",
+      "family": "scene_specific_action_evolution_v3",
+      "sha256": "90886ea1f64d15731bcaa08887f9ebe808d4e1e837303612cb067e5e6b9e2974",
+      "bytes": 10069,
+      "architecture": "proposal",
+      "parameters": 1665,
+      "seed": 8704,
+      "training_ids": [
+        "episode-00",
+        "episode-01",
+        "episode-10",
+        "episode-11"
+      ],
+      "associated_configuration": [
+        "artifacts/scene_specific_action_evolution_v3/fit/frozen.json"
+      ],
+      "recorded_in_frozen_receipt": true,
+      "scene": "Town02 Full64",
+      "output_shape": [
+        40,
+        64,
+        64
+      ],
+      "input_output_contract": "See version index and original training receipt",
+      "propagation_assets": "Restored at original project-relative paths. See version index for shared dependencies.",
+      "training_runtime": "See its original experiment receipt. Migration smoke pairs Torch 2.11.0+cu126.",
+      "reports": [
+        "docs/scene_specific_action_evolution_v3/occlusion-recovery-coherent-field-v3.md"
+      ],
+      "entry": "scripts/setup/wiwo reproduce ssnaes-v3",
+      "release_visibility": "authorized private archive",
+      "recommended_use": "Frozen research comparison or development diagnostic"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+#!/usr/bin/env bash
+set -euo pipefail
+source "$(dirname -- "${BASH_SOURCE[0]}")/context.sh"
+cd "$WIWO_ROOT"
+command_name=${1:-help}
+if (( $# )); then shift; fi
+case "$command_name" in
+    help)
+        printf '%s\n' 'wiwo list {scenes|configs|operators|models}' \
+            'wiwo doctor | assets {restore|verify|pack} ... | platform <existing platform command>' \
+            'wiwo preview ... | smoke [--steps N] [--out PATH] | reproduce {ssnaes-v1|ssnaes-v2|ssnaes-v3|dcn-v4} [stage]'
+        ;;
+    assets) exec "${WIWO_RT_PYTHON:-${WIWO_RT_BASE:-python3.11}}" scripts/setup/assets.py "$@" ;;
+    list)
+        case "${1:-}" in
+            scenes) ls assets/*.xml; scripts/platform/run doctor ;;
+            configs) printf '%s\n' configs/platform/*.json ;;
+            models) cat manifests/models.json ;;
+            operators) cat docs/neural-operators.md ;;
+            *) exit 2 ;;
+        esac
+        ;;
+    doctor) exec "${WIWO_RT_PYTHON:-${WIWO_RT_BASE:-python3.11}}" scripts/setup/doctor.py "$@" ;;
+    platform|preview)
+        export WIWO_PYTHON="${WIWO_RT_PYTHON:?Run bootstrap or set WIWO_RT_PYTHON}"
+        if [[ "$command_name" == preview ]]; then set -- serve "$@"; fi
+        exec scripts/platform/run "$@"
+        ;;
+    smoke|reproduce)
+        : "${WIWO_RT_PYTHON:?Set WIWO_RT_PYTHON}" "${WIWO_TORCH_PYTHON:?Set WIWO_TORCH_PYTHON}"
+        portable=$("$WIWO_RT_PYTHON" scripts/setup/portable.py)
+        export PYTHONPATH="$portable:$WIWO_ROOT/src${PYTHONPATH:+:$PYTHONPATH}"
+        export CUDA_VISIBLE_DEVICES="${WIWO_GPU:-${CUDA_VISIBLE_DEVICES:-0}}"
+        export TRITON_CACHE_DIR="${TRITON_CACHE_DIR:-$WIWO_ROOT/.cache/migration-triton}"
+        if [[ "$command_name" == smoke ]]; then exec "$WIWO_RT_PYTHON" scripts/setup/smoke.py "$@"; fi
+        case "${1:-}" in
+            ssnaes-v1) entry=ssnaes_replay.sh ;;
+            ssnaes-v2) entry=ssnaes_v2_replay.sh ;;
+            ssnaes-v3) entry=ssnaes_v3_replay.sh ;;
+            dcn-v4) entry=dcn4_replay.sh ;;
+            *) exit 2 ;;
+        esac
+        shift
+        exec bash "$portable/$entry" "$@"
+        ;;
+    *) exit 2 ;;
+esac

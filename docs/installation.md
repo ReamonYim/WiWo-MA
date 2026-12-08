@@ -112,3 +112,11 @@ a 180-second timeout and one retry at a smaller viewport. Geometry and material
 bindings are preserved; a resized retry reframes the view to avoid clipping.
 Dimensions and retry history are recorded in the image
 provenance. Override `--width`, `--height` or `--screenshot-timeout` if needed.
+
+## Portable research snapshot
+
+For the two pinned environments, run `scripts/setup/bootstrap.sh` or set
+`WIWO_RT_PYTHON` and `WIWO_TORCH_PYTHON` and run it with `--reuse`.
+Research data and Town02 remain separate private assets. The install workflow,
+checksum verification and post-migration tests are described in
+[server migration](server-migration.md).

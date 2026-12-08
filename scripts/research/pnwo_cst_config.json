@@ -1,0 +1,24 @@
+{
+  "seed": 2811,
+  "epochs": 7,
+  "learning_rate": 0.001,
+  "rx_per_step": 12,
+  "train_element_indices": [0, 3],
+  "train_tones": 16,
+  "loss": {"absolute": 1.0, "movement": 0.55, "spatial": 0.14, "frequency": 0.14, "temporal": 0.14, "actor_support": 0.055},
+  "primary": "cst",
+  "variants": {
+    "coordinate": {"architecture": "coordinate"},
+    "ufno": {"local": false, "temporal": false, "sobolev": false},
+    "cst": {},
+    "cst_modes2": {"modes": 2},
+    "no_fourier": {"spectral": false},
+    "no_local": {"local": false},
+    "no_temporal": {"temporal": false},
+    "no_sobolev": {"sobolev": false},
+    "no_event_mask": {"event_mask": false},
+    "no_sst": {"threshold": false},
+    "no_geometry": {"geometry": false},
+    "with_candidates": {"candidate": true}
+  }
+}

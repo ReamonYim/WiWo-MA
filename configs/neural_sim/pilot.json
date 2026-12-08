@@ -1,0 +1,24 @@
+{
+  "seed": 117,
+  "subcarriers": 16,
+  "spacing_hz": 12500000,
+  "samples_per_src": 6000,
+  "depth": 3,
+  "duration_s": 0.8,
+  "groups": {
+    "train": 24,
+    "validation": 5,
+    "test_action": 5,
+    "test_pose": 5,
+    "test_ue": 5,
+    "test_trajectory": 5,
+    "test_blockage": 5,
+    "test_joint": 5
+  },
+  "epochs": 24,
+  "width": 48,
+  "pair_weight": 0.12,
+  "delta_floor": 0.00001,
+  "learning_rate": 0.0015,
+  "batch_groups": 3
+}

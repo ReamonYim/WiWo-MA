@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "reference_handling": "Preserve original bytes, scope and trajectory splits. Keep sealed routes out of model selection.",
+  "datasets": [
+    {
+      "name": "Corpus-504",
+      "path": "artifacts/neural_sim_v3/production-01/corpus-504",
+      "profile": "full"
+    },
+    {
+      "name": "Dynamic-144",
+      "path": "artifacts/neural_sim_v3/production-01/dynamic-144",
+      "profile": "full"
+    },
+    {
+      "name": "DC-NWFS V1",
+      "path": "artifacts/neural_wireless_environment_v1",
+      "profile": "research"
+    },
+    {
+      "name": "DC-NWFS V2",
+      "path": "artifacts/neural_wireless_environment_v2",
+      "profile": "research"
+    },
+    {
+      "name": "DC-NWFS V3",
+      "path": "artifacts/neural_wireless_environment_v3",
+      "profile": "research"
+    },
+    {
+      "name": "DC-NWFS V4",
+      "path": "artifacts/neural_wireless_environment_v4",
+      "profile": "research"
+    },
+    {
+      "name": "SS-NAES V1",
+      "path": "artifacts/scene_specific_action_evolution_v1",
+      "profile": "research"
+    },
+    {
+      "name": "SS-NAES V2",
+      "path": "artifacts/scene_specific_action_evolution_v2",
+      "profile": "research"
+    },
+    {
+      "name": "SS-NAES V3",
+      "path": "artifacts/scene_specific_action_evolution_v3",
+      "profile": "research"
+    },
+    {
+      "name": "Original plus imported Town02",
+      "path": "assets/town02",
+      "profile": "core",
+      "public": false
+    }
+  ]
+}

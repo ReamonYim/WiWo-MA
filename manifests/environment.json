@@ -1,0 +1,30 @@
+{
+  "OS": "Ubuntu 20.04.1 LTS",
+  "python_RT": "3.11.18",
+  "RT_dependencies": {
+    "sionna-rt": "2.2.0",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "h5py": "3.16.0",
+    "viser": "1.1.1",
+    "playwright": "1.62.0",
+    "trimesh": "5.1.1",
+    "matplotlib": "3.11.2",
+    "zstandard": "0.25.0"
+  },
+  "GPU": "4 × NVIDIA L40",
+  "driver": "580.178.04",
+  "torch": "2.11.0+cu126",
+  "torch_CUDA_runtime": "12.6",
+  "torch_Python": "3.10",
+  "torch_triton": "3.6.0",
+  "torch_NumPy": "2.2.6",
+  "OptiX": "Driver library loaded and probed on the target host",
+  "requirements": {
+    "RT": "requirements/rt-migration.txt",
+    "Torch": "requirements/torch-migration.txt"
+  },
+  "offline_image": false
+}

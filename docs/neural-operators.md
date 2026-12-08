@@ -1,0 +1,21 @@
+# Wireless propagation operators
+
+Full64 fast operators produce complex `[40,64,64]` from a physical endpoint packet and scenario assets. Their training and physical audits use offline native data. The online quick path has no native RT call or target labels. Anchor-based methods consume a frozen **initial** CIR rather than ground truth for every candidate. The [checkpoint catalog](../manifests/models.json) identifies all private weight files and adjacent training configurations.
+
+| Version | Inputs and readout | Anchor and recurrence | Entry, outcome |
+|---|---|---|---|
+| PNWO and adaptive finite surfaces | Ordered surfaces, stationary rays, Jones cascade and explicit phase | Physical query, with optional proposal or prior | [Prototype](neural_sim_v3/pnwo-prototype.md), [adaptive solver](neural_sim_v3/pnwo-v2.md), [trusted reference](neural_sim_v3/pnwo-trusted-wave-operator.md). Sparse support constrains reconstruction. |
+| Dynamic Neural Jones | Endpoint state and physical modal/path features | History-dependent experiments | [Report](neural_sim_v3/dynamic-neural-wave-operator.md). Candidate coverage limits gains. |
+| CST-NO | State-to-continuous complex representation | See separately evaluated input protocols | [Report](neural_sim_v3/continuous-spatiotemporal-neural-operator.md). Retained as a comparator. |
+| Physics-Anchored | Sparse physical anchors with wave-executed readout | Anchor-based | [V2](neural_sim_v3/physics-anchored-neural-wave-operator-v2.md). Physical constraints preserve useful structure. |
+| CIR Continuous | CIR anchors, pose changes and coherent field transport | Initial/native control CIR | [V3](neural_sim_v3/cir-continuous-neural-propagation-operator-v3.md). Transport identifies dynamic coverage gaps. |
+| Dynamic support | Geometry and support proposals | Event-local support update | [V4](neural_sim_v3/dynamic-neural-propagation-support-operator-v4.md). Finite geometry checks remain necessary. |
+| DC-NWFS V1 | Scenario field and continuous TX/RX endpoint state | Absolute, no recurrent drift | [V1](neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md), `scripts/research/dcn_fit.py`. Baseline absolute field. |
+| DC-NWFS V2 | Shared modal atlas and physical calibration | Absolute, calibrated offline | [V2](neural_wireless_environment_v2/dynamic-compositional-neural-wireless-field-v2.md), `dcn2_fit.py`. Layout changes expose model coverage. |
+| DC-NWFS V3 | Atlas, mesh and dynamic visibility | Absolute, no initial online anchor | [V3](neural_wireless_environment_v3/certified-dynamic-field-learning.md), recovered inference through `wiwo smoke`. |
+| DC-NWFS V4 | Continuous spatial parameters and certified Actor field | Absolute from frozen scenario asset | [V4](neural_wireless_environment_v4/continuous-spatial-certified-actor-field.md), `wiwo reproduce dcn-v4`. True mesh improves support checks. |
+| SS-NAES V1 | Current packet, CIR and learned action operators | Absolute, recurrent, expert and hybrid paths | [V1](scene_specific_action_evolution_v1/scene-specific-neural-action-evolution-simulator.md), `wiwo reproduce ssnaes-v1`. Free-running drift remains. |
+| SS-NAES V2 | Current packet, certified first-order Actor geometry and coherent coefficient network | Absolute frozen geometry, with historical CIR comparators | [V2](scene_specific_action_evolution_v2/cross-action-certified-dynamic-field-v2.md), `wiwo reproduce ssnaes-v2`. Native-reference ambiguity documented. |
+| SS-NAES V3 | Packet, static endpoint cache, Actor bank and optional mixed-order chains, ranker or coefficient model | Frozen deterministic recovery is stateless apart from exact cache | [V3](scene_specific_action_evolution_v3/occlusion-recovery-coherent-field-v3.md), `wiwo smoke` and `wiwo reproduce ssnaes-v3`. Conditional learned gains and support gaps reported. |
+
+The recovered DC-NWFS V3 dataset and mesh checkpoint are shared by V4 and SS-NAES. Restore the V4 static BVH, vehicle faces and fitted scene tables alongside those files. SS-NAES V1 also requires its anchors and scenario-domain data. V2 needs its face bank and model weights. V3 requires V2's prior plus its own face bank, mixed-order bank, fit receipt and weights. Keep the project-relative paths. [Asset profiles](server-migration.md) · [Reproduction](reproduction.md)

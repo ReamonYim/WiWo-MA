@@ -1,0 +1,15 @@
+# 1. Native GPU data verification
+
+All **48 original CUDA states** were read from the frozen runs. The three committed indices agree with their per-frame receipts. The 22 source/configuration hashes were validated for each run; both new runs bind to the exact Smoke receipt. The reader verifies each input hash, configuration fingerprint, state, frequency offsets and RX mask, then compares the saved SDK spatial coordinates with the Float32 port map. It verifies the raw SDK-valid polarized terms against the compact path table and reconstructs CFR with every valid term, the recorded unaligned delay, and the baseband offsets. All 48 CFRs are finite and nonzero complex64.
+
+| Package | States | Cases | CFR axes [UE,RX,TX,tone] | Spatial TX/RX | Carrier and tones | Worker time |
+|---|---:|---|---|---|---|---:|
+| Smoke | 2 | LOS and one concrete reflection | [1,2,2,16] | 1/1 | 3.5 GHz, 16 × 30 kHz spacing | 4.399 s |
+| MA | 27 | 18 same-time pose interventions including Control and Restore; 9 repeated controls or actions | [1,2,8,16] | 4/1 | 3.5 GHz, 16 × 30 kHz spacing | 18.954 s |
+| Town02 | 19 | 3 no-actor controls, 3 nominal witness states, 9 material sensitivity states, 4 same-time micro-actions | [1,2,2,64] | 1/1 | 2.8 GHz, 64 × 30 kHz spacing | 30.199 s |
+
+The receipt uses Sionna RT 2.2.0, Mitsuba 3.9.1, Dr.Jit 1.5.0 and CUDA device selection 0 on a server L40. All native states use physical spatial devices with real polarization ports. The maximum complete CIR reconstruction NMSE across the MA and Town02 groups was **2.62e−14** and **3.12e−14**, respectively. The worker's geometry attestation and independent readback validate recorded endpoint identity. The raw tables do not independently remeasure antenna orientation inside the driver. Smoke's direct and reflected analytical agreement is documented separately. These checks establish file/solver consistency. They do not validate every physical material or certify all discovered paths as unique physical rays.
+
+For the MA main group, all UE state, positions, orientation, actor context, time (2.4 s), materials, seed 42 and 16,000 rays/source matched. Each probe was paired to the matching exact action pose, with no state changes other than the serialized configuration ID caused by altering the seed or ray budget. Town02 action/control at 0.45 s has identical UE pose and six-part vehicle transform; Actor state also matches across all material profiles for the respective witness timestamps. The no-actor controls intentionally omit the full actor geometry. None of the 19 city states is a reduced multiport array or a Full64 diagnostic. The 48 states are an instrumented engineering study with shared controls and trajectories. The independent production training environment count is zero.
+
+The complete per-frame inventory, hashes, wireless/solver configurations, support and timing are in `native-inventory.json`. The original worker also records larger elapsed wall time than the per-frame retiming because it includes initialization, JIT, mechanics and writing.

@@ -1,0 +1,10 @@
+{
+  "budget": 2,
+  "width": {"physics": 64, "fourier": 15},
+  "directions": 12,
+  "limit": 0.25,
+  "learning_rate": 0.0005,
+  "delta_weight": 0.5,
+  "epochs": 18,
+  "seeds": [1337, 2027]
+}

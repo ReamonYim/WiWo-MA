@@ -1,0 +1,12 @@
+# 4. Local wave representation feasibility
+
+**Comparative feasibility | unknown until the native path experiment.** The V1 two-bounce and V2 static plane cache win on the shared-formula reflector task. V2 fixed sites fail to follow moving specular points. Neither observation establishes local persistence, required angular mode counts, or acceptable residuals in native Town02.
+
+| Candidate | Offline information | Candidate-time operation | Primary failure test |
+|---|---|---|---|
+| A. Path-supported local basis | Train-only native anchors, ordered interaction/type words, finite face support and material/polarized CIR | Update image points only for the cached specular words, update radiating directions, recompute slab interaction and screen each new segment with the actual actor mesh | Faces and paths missed at the anchor, unsupported suffixes, near-grazing solutions, point crossing outside finite supports and dynamic birth/death |
+| B. Local angular or spherical modes | Train-only directions or fitted modes and a polarized transfer amplitude per anchor; shared anchor label count with A | Evaluate physical port coordinates and rotations, use plane-wave phase only where its error bound is appropriate; evaluate exact distances to fixed spherical centres elsewhere | Phase curvature, near-field motion, collapse of mode count across larger legal workspaces and anchor selection across changes in environment |
+
+For a single leg emitted by a fixed point at range R with a displacement δ smaller than R, the second-order error of the angular approximation is bounded by approximately ||δ||²/[2(R−||δ||)]. Multiplying a length bound by 2π/λ gives a phase bound. Use an absolute-frequency grid and both ends when both move. This bound describes a single fixed-centre leg. Moving specular points, changing directions and new multipath require separate validation.
+
+For the comparison, keep the same **training-only anchors**, raw CIR conventions, scene configuration and offline native query budget. Vary the distance and rotation from the nearest admissible anchor on groups held out by geometry and actor trajectory. Tabulate per-link errors and rank stability within the same episode, separate by block events and weak users, and record anchor cache memory and hit rate. Keep path diagnostics using current-state query labels out of the online score. Do not choose anchors from already-scored test trajectories.

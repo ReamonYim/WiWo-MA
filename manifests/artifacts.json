@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "archive": "Private volumes with archive-index.json and per-file SHA-256",
+  "visibility": "All raw artifacts, weights, assets and archived logs are transferred privately",
+  "volumes": {
+    "core": "Town02 import and source, current deterministic BVHs, tables and frozen fields",
+    "research": "Operator families, trained checkpoints and research datasets except the two bulk historical groups",
+    "history-corpus504": "Corpus-504 preserved at its original directory",
+    "history-dynamic144": "Dynamic-144 preserved at its original directory",
+    "history-other": "Remaining original technical records, visualizations and historical outputs"
+  },
+  "directory_totals": {
+    "neural_sim": {
+      "bytes": 10056652,
+      "files": 41
+    },
+    "neural_sim_v2": {
+      "bytes": 4111713,
+      "files": 51
+    },
+    "neural_sim_v3": {
+      "bytes": 18893822213,
+      "files": 22457
+    },
+    "neural_wireless_environment_v1": {
+      "bytes": 345438635,
+      "files": 963
+    },
+    "neural_wireless_environment_v2": {
+      "bytes": 497414558,
+      "files": 2997
+    },
+    "neural_wireless_environment_v3": {
+      "bytes": 498494814,
+      "files": 3390
+    },
+    "neural_wireless_environment_v4": {
+      "bytes": 929668446,
+      "files": 5611
+    },
+    "scene_specific_action_evolution_v1": {
+      "bytes": 2963445142,
+      "files": 3553
+    },
+    "scene_specific_action_evolution_v2": {
+      "bytes": 1251170326,
+      "files": 5578
+    },
+    "scene_specific_action_evolution_v3": {
+      "bytes": 1806393710,
+      "files": 6348
+    }
+  }
+}

@@ -57,3 +57,7 @@ id_ed25519*
 .idea/
 .vscode/*
 !.vscode/settings.json
+
+# Rebuilt migration runtime adapters
+.venv-torch/
+scripts/.wiwo-research/

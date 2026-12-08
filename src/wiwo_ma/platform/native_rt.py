@@ -83,7 +83,7 @@ class NativeRT:
             if not np.array_equal(actual.view(np.uint32),vertices.view(np.uint32)):raise ValueError('SDK actor BVH geometry differs from canonical UI vertices')
         dr.eval();dr.sync_thread()
 
-    def solve(self,state):
+    def solve(self,state,*,execution=None):
         self.check_budget();mi,dr,rt=self.mi,self.dr,self.rt;start=time.perf_counter();cfg=self.config
         if state['configuration_sha256']!=__import__('wiwo_ma.platform.config',fromlist=['fingerprint']).fingerprint(cfg):raise ValueError('State/configuration mismatch')
         txpol=len(self.scene.tx_array.antenna_pattern.patterns);rxpol=len(self.scene.rx_array.antenna_pattern.patterns)
@@ -97,8 +97,9 @@ class NativeRT:
             self.rx_names.append(name)
         self._update_actor(state);geometry_done=time.perf_counter();pieces=[];paths_out=[];batches=[];valid=None
         settings={key:cfg['rt'][key] for key in ['max_depth','max_num_paths_per_src','samples_per_src','synthetic_array','los','specular_reflection','diffuse_reflection','refraction','diffraction','edge_diffraction','diffraction_lit_region','seed']}
-        for first in range(0,len(tx),cfg['rt']['tx_device_chunk']):
-            self.check_budget();begun=time.perf_counter();indices=np.arange(first,min(first+cfg['rt']['tx_device_chunk'],len(tx)))
+        chunk=cfg['rt']['tx_device_chunk'] if execution is None else execution.chunk
+        for first in range(0,len(tx),chunk):
+            self.check_budget();begun=time.perf_counter();indices=np.arange(first,min(first+chunk,len(tx)))
             for name in self.tx_names:self.scene.remove(name)
             self.tx_names=[]
             for i in indices:
@@ -108,17 +109,27 @@ class NativeRT:
                 actual=np.asarray(self.scene.transmitters[name].orientation).reshape(3)
                 if not np.array_equal(actual.view(np.uint32),angles.view(np.uint32)):raise ValueError('SDK antenna-pattern orientation differs from canonical Float32 angles')
                 self.tx_names.append(name)
+            if execution is not None:
+                execution.before_trace(self,first,settings)
             p=self.solver(scene=self.scene,**settings);self.calls+=1
             dr.eval();dr.sync_thread();trace_done=time.perf_counter()
+            if execution is not None:
+                execution.mark('cfr',first)
             actual_tx=np.asarray(p.sources).T;actual_rx=np.asarray(p.targets).T
             if not np.array_equal(actual_tx.view(np.uint32),tx[indices].view(np.uint32)) or not np.array_equal(actual_rx.view(np.uint32),rx.view(np.uint32)):
                 raise ValueError('Actual SDK endpoint coordinates disagree with physical/UI state')
             raw=p.cfr(frequencies=mi.Float(frequency_offsets(cfg)),num_time_steps=1,normalize_delays=False,normalize=False,out_type='numpy')
             values,valid=arrange_cfr(raw,rxmap,indices,cfg);pieces.append(values)
+            if execution is not None:
+                execution.mark('path_export',first)
             if self.complete_path_sink is not None:
                 from .path_capture import complete_V_paths
                 self.complete_path_sink(int(first),complete_V_paths(p,self.scene,cfg,int(first),rxmap))
             paths_out.extend(self._display_paths(p,indices,rxmap,state,txpol,rxpol))
+            if execution is not None:
+                execution.mark('before_release',first)
+                del p, raw, actual_tx, actual_rx
+                execution.release(self,first)
             dr.sync_thread();batches.append(dict(first_tx_device=int(first),spatial_sources=len(indices),SDK_wall_seconds=trace_done-begun,
                 CFR_and_capture_wall_seconds=time.perf_counter()-trace_done,total_wall_seconds=time.perf_counter()-begun))
             self.check_budget()
