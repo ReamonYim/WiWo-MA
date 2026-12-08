@@ -1,0 +1,90 @@
+{
+  "source": "artifacts/scene_specific_action_evolution_v3/study-receipt.json",
+  "source_sha256": "90845a355ea45020a961f249ef966f75455722c251ea8d69ba610f3717dd82d3",
+  "native_event_solves": 175,
+  "native_long_postfreeze_solves": 30,
+  "acceptance": {
+    "acceptance_passed": false,
+    "observations": {
+      "worst_CSI_NMSE": {
+        "value": 0.021528687328100204,
+        "threshold": 0.01,
+        "comparison": "at_most",
+        "passed": false,
+        "scope": "Four independent Raw100K event windows"
+      },
+      "delta_median": {
+        "value": 0.8706400394439697,
+        "threshold": 0.05,
+        "comparison": "at_most",
+        "passed": false,
+        "scope": "All 56 adjacent ten-millisecond Raw100K transitions"
+      },
+      "delta_P95": {
+        "value": 2.434350073337555,
+        "threshold": 0.1,
+        "comparison": "at_most",
+        "passed": false,
+        "scope": "All 56 adjacent ten-millisecond Raw100K transitions"
+      },
+      "MRT_deployment_loss": {
+        "value": 0.08527630177018797,
+        "threshold": 0.05,
+        "comparison": "at_most",
+        "passed": false,
+        "scope": "Worst window, same-state Raw100K deployed MRT"
+      },
+      "Spearman": {
+        "value": 0.7999999999999999,
+        "threshold": 0.95,
+        "comparison": "at_least",
+        "passed": false,
+        "scope": "Both same-start Raw100K branch groups"
+      },
+      "end_to_end_median_ms": {
+        "value": 28.2804062590003,
+        "threshold": 10.0,
+        "comparison": "at_most",
+        "passed": false,
+        "scope": "Actual complete 10 ms step"
+      },
+      "throughput_128_steps_s": {
+        "value": 151.74505854791857,
+        "threshold": 265.6,
+        "comparison": "at_least",
+        "passed": false,
+        "scope": "Actual independent parallel environments"
+      },
+      "observed_online_native_RT": {
+        "value": 0,
+        "threshold": 0,
+        "comparison": "at_most",
+        "passed": true,
+        "scope": "Complete measured sequence"
+      },
+      "GPU_Full64_median_ms": {
+        "value": 9.892864227294922,
+        "threshold": 5.0,
+        "comparison": "at_most",
+        "passed": false,
+        "scope": "All complex CSI elements and resident propagation"
+      },
+      "dense_long_delta_P95": {
+        "value": 2.3836502921999125,
+        "threshold": 0.1,
+        "comparison": "at_most",
+        "passed": false,
+        "scope": "Long trajectory: Raw100K ten-millisecond pairs only"
+      },
+      "long_MRT_loss": {
+        "value": 0.06191654635954846,
+        "threshold": 0.05,
+        "comparison": "at_most",
+        "passed": false,
+        "scope": "Native checkpoints only"
+      }
+    },
+    "reason": "Same-target physical and deployment thresholds apply. Independent partial certificates supplement the full Raw100K comparisons."
+  },
+  "WAM_development": false
+}
