@@ -1,0 +1,25 @@
+name: Publish SS-NAES V3 research snapshot
+on:
+  push:
+    branches:
+      - publish-ssnaes-v3-20261209
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'ReamonYim/WiWo-MA'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      SNAPSHOT: 7087ec0aa57472765f1ca4c48211a457e1d5d587
+      TAG: research-ssnaes-v3-20261209
+    steps:
+      - name: Publish the verified source snapshot only
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/commits/$SNAPSHOT" --jq .sha)" = "$SNAPSHOT"
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --prerelease --target "$SNAPSHOT" \
+            --title "Research Snapshot — SS-NAES V3 (2026-12-09)" \
+            --notes "Full64 physics platform and experimental zero-online-RT acceleration. The formal accelerator gate has not passed. World Action Model development has not started. See the server migration guide. Original Town02 resources, weights, native data and sealed references are supplied in the authorized private archive."
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" --jq .object.sha)" = "$SNAPSHOT"
