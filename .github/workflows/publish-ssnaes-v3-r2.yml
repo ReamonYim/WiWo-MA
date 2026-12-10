@@ -1,0 +1,25 @@
+name: Publish SS-NAES V3 research snapshot
+on:
+  push:
+    branches:
+      - publish-ssnaes-v3-20261209-r2
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'ReamonYim/WiWo-MA'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      SNAPSHOT: 592100adafe779120a2c803bef544a569442f394
+      TAG: research-ssnaes-v3-20261209-r2
+    steps:
+      - name: Publish the verified source snapshot only
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/commits/$SNAPSHOT" --jq .sha)" = "$SNAPSHOT"
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --prerelease --target "$SNAPSHOT" \
+            --title "Research Snapshot — SS-NAES V3 (migration revision 2)" \
+            --notes "Town02 Full64 physics and experimental zero-online-RT acceleration through SS-NAES V3. GPU CSI median 9.89 ms and normal production step median 28.28 ms in the frozen V3 study. Formal accelerator acceptance remains open. Wireless World Action Model development has not started. This revision includes verified source-only documentation links and protects restored private assets. See docs/server-migration.md for the clean checkout and separate RT and PyTorch environments. The authorized private archive supplies Town02, frozen weights, propagation tables, raw CSI/CIR and sealed references."
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" --jq .object.sha)" = "$SNAPSHOT"
