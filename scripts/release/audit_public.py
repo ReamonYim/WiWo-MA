@@ -16,7 +16,11 @@ PATTERNS={
     'URL_password':rb'https?://[^\s/@:]+:[^\s/@]+@',
     'machine_absolute_path':rb'(?:/'+b'root'+rb'/|/'+b'home'+rb'/[A-Za-z0-9_.-]+/|[A-Za-z]:\\Users\\)',
 }
-FORBIDDEN_PREFIXES=('.releasework/','.venv/','.envs/','.cache/','.state/','artifacts/','experiments/','dist/','build/','releases/')
+FORBIDDEN_PREFIXES=(
+    '.releasework/', '.venv/', '.envs/', '.cache/', '.state/', 'artifacts/',
+    'experiments/', 'dist/', 'build/', 'releases/', 'assets/town02/',
+    'assets/_authorized_town02_source/',
+)
 FORBIDDEN_SUFFIXES=('.h5','.hdf5','.npy','.npz','.pt','.pth','.ckpt','.pickle','.pkl','.pem','.key','.so','.dll','.log','.jsonl','.blend')
 REVIEWABLE_RULES = {'machine_absolute_path', 'private_network_address'}
 

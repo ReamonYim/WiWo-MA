@@ -47,6 +47,7 @@ assets/platform/viser-ordered-gui-v1/index.html
 assets/platform/viser-ordered-gui-v1/adapter.json
 # Local Town02 resources retain their original ownership and source manifest.
 assets/town02/
+assets/_authorized_town02_source/
 
 # Credentials and editor-local files
 *.pem

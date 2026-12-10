@@ -47,6 +47,25 @@ def test_banned_data_and_private_paths_are_caught_without_printing_them():
     assert {x['rule'] for x in findings}=={'forbidden_release_path','machine_absolute_path'}
 
 
+@pytest.mark.parametrize('name', ['assets/town02/scene.xml', 'assets/_authorized_town02_source/scene.xml'])
+def test_public_scan_and_bundle_reject_private_scene_assets(tmp_path, monkeypatch, name):
+    audit = tool('audit_public.py')
+    findings = []
+    audit.scan(name, b'<scene/>', 'index', findings)
+    assert findings == [dict(layer='index', path=name, rule='forbidden_release_path')]
+
+    bundle = tool('source_bundle.py')
+    repository(tmp_path)
+    scene = tmp_path / name
+    scene.parent.mkdir(parents=True)
+    scene.write_text('<scene/>')
+    run(tmp_path, 'add', name)
+    monkeypatch.setattr(bundle, 'ROOT', tmp_path)
+    monkeypatch.setattr(sys, 'argv', ['bundle', '--output', str(tmp_path / 'result.tar.gz')])
+    with pytest.raises(ValueError, match='Forbidden bundle input'):
+        bundle.main()
+
+
 def test_review_is_pinned_to_exact_bytes_and_cannot_hide_credentials():
     m = tool('audit_public.py')
     name = 'legacy.sh'

@@ -13,7 +13,11 @@ def main():
         if not record:continue
         meta,name=record.split(b'\t',1);mode,oid,stage=meta.decode().split();name=name.decode()
         assert stage=='0' and mode in ('100644','100755')
-        if name.startswith(('.releasework/','artifacts/','experiments/','dist/','data/demo','.venv/','.cache/')) or name.endswith(('.h5','.npz','.npy','.so','.log','.jsonl')):raise ValueError('Forbidden bundle input: '+name)
+        if name.startswith((
+            '.releasework/', 'artifacts/', 'experiments/', 'dist/', 'data/demo',
+            '.venv/', '.cache/', 'assets/town02/', 'assets/_authorized_town02_source/',
+        )) or name.endswith(('.h5','.npz','.npy','.so','.log','.jsonl')):
+            raise ValueError('Forbidden bundle input: '+name)
         data=subprocess.check_output(['git','-C',str(ROOT),'cat-file','blob',oid]);assert data==(ROOT/name).read_bytes(),'Unstaged modification: '+name
         payload[name]=data;modes[name]=int(mode[-3:],8)
     assert payload
