@@ -1,5 +1,5 @@
 """Release guards use synthetic secrets and isolated temporary Git histories."""
-import importlib.util,json,subprocess,sys,tarfile
+import hashlib,importlib.util,json,subprocess,sys,tarfile
 from pathlib import Path
 import pytest
 
@@ -45,3 +45,36 @@ def test_banned_data_and_private_paths_are_caught_without_printing_them():
     m=tool('audit_public.py');findings=[];m.scan('data/raw.h5',b'fixture','index',findings)
     m.scan('settings.txt',('/'+'root'+'/someone/private').encode(),'index',findings)
     assert {x['rule'] for x in findings}=={'forbidden_release_path','machine_absolute_path'}
+
+
+def test_review_is_pinned_to_exact_bytes_and_cannot_hide_credentials():
+    m = tool('audit_public.py')
+    name = 'legacy.sh'
+    old = b'/' + b'root/project/research\n'
+    reviewed = {name: {'sha256': hashlib.sha256(old).hexdigest(),
+                       'rules': {'machine_absolute_path': [1], 'GitHub_token': [2]}}}
+    findings = []
+    m.scan(name, old, 'history', findings, reviewed)
+    assert findings == []
+    edited = old + ('ghp_' + 'A' * 36).encode()
+    m.scan(name, edited, 'index', findings, reviewed)
+    assert {x['rule'] for x in findings} == {'machine_absolute_path', 'GitHub_token'}
+    reviewed[name]['sha256'] = hashlib.sha256(edited).hexdigest()
+    findings.clear()
+    m.scan(name, edited, 'index', findings, reviewed)
+    assert [x['rule'] for x in findings] == ['GitHub_token']
+
+
+def test_markdown_checks_only_accept_indexed_private_targets(tmp_path, monkeypatch):
+    m = tool('check_links.py')
+    monkeypatch.setattr(m, 'ROOT', tmp_path)
+    (tmp_path / 'manifests').mkdir()
+    (tmp_path / 'manifests/research-doc-links.json').write_text(json.dumps({
+        'archive_paths': {'artifacts/cert/result.json': {'sha256': 'a' * 64, 'volume': 'research'}}
+    }))
+    page = tmp_path / 'README.md'
+    page.write_text('[Certified result](artifacts/cert/result.json)\n')
+    m.main()
+    page.write_text('[Misspelt result](artifacts/cert/results.json)\n')
+    with pytest.raises(SystemExit, match='artifacts/cert/results.json'):
+        m.main()

@@ -1,0 +1,244 @@
+{
+  "files": {
+    "docs/neural_sim_v3/01-runtime.md": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          12
+        ]
+      },
+      "sha256": "e4ddbf6b900b2b2c8896e944d5c1b0ee2d640a339e627c1f665bae980843603e"
+    },
+    "docs/neural_sim_v3/accelerated-transport.md": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          221
+        ]
+      },
+      "sha256": "b34af964e6a4d36b38673b8cfc57fb6369994fa4ce3eec8bbe86670cf9f6db6c"
+    },
+    "docs/neural_sim_v3/continuous-spatiotemporal-neural-operator.md": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          132
+        ]
+      },
+      "sha256": "7f786f1a3c51946c28012a42aabcb0170a7f647f2f843815b058d06514759a51"
+    },
+    "docs/neural_sim_v3/dynamic-neural-wave-operator.md": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          76
+        ]
+      },
+      "sha256": "5f944032b4cc97790c6920244d7f78be1966e0362ec4f6ea92f34b71e6e31fa5"
+    },
+    "docs/neural_sim_v3/physics-anchored-neural-wave-operator-v2.md": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          88,
+          91
+        ]
+      },
+      "sha256": "3a0c5fa65fa1d4c3201ad777d1024e29a2e6d3b7c95371d6fe762e8cf26ef6c8"
+    },
+    "docs/neural_sim_v3/pnwo-high-order.md": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          60,
+          63
+        ]
+      },
+      "sha256": "547fa5408c8581c9d3873ea900bfc882e9922a41f2b1c76932595e39be181e94"
+    },
+    "docs/neural_sim_v3/pnwo-prototype.md": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          124,
+          137,
+          140
+        ]
+      },
+      "sha256": "c5648442732d90e4c9fcf788618491bcba6ff669ab66b2e0f261e0cc8cc0d8f0"
+    },
+    "docs/neural_sim_v3/pnwo-v2.md": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          87
+        ]
+      },
+      "sha256": "cc0ad35a973494c40980b15257a30186ac6cbc63bb8f152ca93f68e90e5d7ac4"
+    },
+    "docs/neural_wireless_environment_v1/dynamic-compositional-neural-wireless-field.md": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          136,
+          139
+        ]
+      },
+      "sha256": "8603fe41a2ecf5f9dd420752e35c061e2f9b409c2ad2a69ae34c4af47abc51f5"
+    },
+    "docs/neural_wireless_environment_v2/dynamic-compositional-neural-wireless-field-v2.md": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          130,
+          133
+        ]
+      },
+      "sha256": "c2a7b5f71d9d07d7106eb07f8dbded8322b303d0a9fa9cdf1a1c511b59913a19"
+    },
+    "docs/neural_wireless_environment_v3/certified-dynamic-field-learning.md": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          138
+        ]
+      },
+      "sha256": "a0ad94fef9e9d6bbc58a4bf53ed3a8b69c8b8b2fd9efc9debf23c68d7f89d542"
+    },
+    "docs/neural_wireless_environment_v4/continuous-spatial-certified-actor-field.md": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          147
+        ]
+      },
+      "sha256": "ef5e01c74f685f6d69a215aa773dfa4856c0c9a148dfea4dd93a3b5a6066107d"
+    },
+    "requirements/torch-host-snapshot.txt": {
+      "reason": "Pinned CUDA package version",
+      "rules": {
+        "private_network_address": [
+          24
+        ]
+      },
+      "sha256": "8960d4d05a45e7446b8220f3945cf98371d084665fca9cfc2d6d60afdda52956"
+    },
+    "scripts/research/dcn2_device.py": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          15
+        ]
+      },
+      "sha256": "36a9587c2902ecee7fa2376d18408eeb63bbb0f7d474e3df9db3382044ad1bb8"
+    },
+    "scripts/research/dcn4_replay.sh": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          13
+        ]
+      },
+      "sha256": "6233f4a94f50bc241314d917112ed43ebb83f62b03adf6c4449722a9df5cc61a"
+    },
+    "scripts/research/dcn_env.py": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          17
+        ]
+      },
+      "sha256": "fbdde04e80ba908990d6d8bd2296e542648808b293c8254fc1e67af53206857b"
+    },
+    "scripts/research/nwt_accelerated.py": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          327
+        ]
+      },
+      "sha256": "27cea33bda03be8a1d863e3da822a3f8514877ad9dee139af5d4db051ef1ccec"
+    },
+    "scripts/research/nwt_live_regression.py": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          106
+        ]
+      },
+      "sha256": "a0639f0e0c576316ad76a8576a325111b5d0dfaff009ad8133e24955d857d8e3"
+    },
+    "scripts/research/pnwo_anchor_live.py": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          324
+        ]
+      },
+      "sha256": "843844d9389cc2d747c904c766c1efd8bcd9326683bf05eebb87df023bd85996"
+    },
+    "scripts/research/pnwo_cir_live.py": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          240
+        ]
+      },
+      "sha256": "a2314fe2f42603f26a4cfc5efb9985ce4741b5ffe7c17cb410071b941e5ee0d8"
+    },
+    "scripts/research/pnwo_live.py": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          46
+        ]
+      },
+      "sha256": "3e5f4070c48c75c3b72c1eae5f936b334dd9bd4a798bb80762cee16ec12a560f"
+    },
+    "scripts/research/pnwo_support_live.py": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          266
+        ]
+      },
+      "sha256": "9452c6968ba7c4c007e26a6c8eaa4d0dc2fe7d50add9831fd2058f895a64146e"
+    },
+    "scripts/research/ssnaes_replay.sh": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          7
+        ]
+      },
+      "sha256": "e28e3f7dd389353b35194747b048c8fade18b813a068b6361cee4f65b34c6240"
+    },
+    "scripts/research/ssnaes_v2_replay.sh": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          6
+        ]
+      },
+      "sha256": "bc4d44992c4a5ff66aa55eac1bcf7717ae48ce87111575bc50c48afd40b4977a"
+    },
+    "scripts/research/ssnaes_v3_replay.sh": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          6
+        ]
+      },
+      "sha256": "0606ae1ec50b67d0345c09e1f272d8b7d251f0d737a3897e3f8cddeec374a689"
+    },
+    "tests/neural_sim_v3/test_accelerated_wave_dtype.py": {
+      "reason": "Frozen research installation path",
+      "rules": {
+        "machine_absolute_path": [
+          20
+        ]
+      },
+      "sha256": "6234de278dd056b51a1cdcd9699486aa0d2007be2813674f4ef5516c51110211"
+    }
+  }
+}

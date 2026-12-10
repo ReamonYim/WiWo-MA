@@ -1,0 +1,788 @@
+{
+  "archive_paths": {
+    "artifacts/neural_sim_v2/engineering-summary.png": {
+      "volume": "research",
+      "sha256": "1f78f2d02489cdb730e35d05f4cc6a4cf21542bea696535066d7192263f37307"
+    },
+    "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/live-same-accuracy.json": {
+      "volume": "research",
+      "sha256": "3c0ce716461557addda4ad3b42840ff4bb749ad4bab21d109f80ed51ab27a8f0"
+    },
+    "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/l40-fit-v3/validation.json": {
+      "volume": "research",
+      "sha256": "5e2a9d817959cd416a1718e945242b77aa662e9e36673f5f118d867c456107b7"
+    },
+    "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/l40-fit-v3/historical-develop.json": {
+      "volume": "research",
+      "sha256": "3716b3829afdf2993e2983cf628b5b7c93ea0affd31b946e20247968d66c2510"
+    },
+    "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/l40-fit-v3/frozen.json": {
+      "volume": "research",
+      "sha256": "1e3f56a26c1e55a1285cd473801d8f0503c7012092e90bceb9354d45ad4c89b7"
+    },
+    "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/oracles.json": {
+      "volume": "research",
+      "sha256": "69382964433bd4440cc6aa8817d2c665cc4390ad6ac0bf58257191b833818951"
+    },
+    "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/learned-scattering-ablation.json": {
+      "volume": "research",
+      "sha256": "5548c970767c750d609aa72887e2f9f30e4cc7744ce0a9691a25f13a048a4f44"
+    },
+    "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/plan.json": {
+      "volume": "research",
+      "sha256": "90cad757228b9da6ca9df93d3bcfe4c2d0d8813466f3212325bea1bbf9587e4a"
+    },
+    "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/pilot-result.json": {
+      "volume": "research",
+      "sha256": "99945522a236ea1d1d3d0cef6428be19dd0f5eeb2603030ffd0c97c44f6eaedb"
+    },
+    "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/mechanics.json": {
+      "volume": "research",
+      "sha256": "45f70fabd57a6362b26afaafc354ea9f97e711cd138a25f1c5c755b15cec3dd4"
+    },
+    "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/mechanics-timing.json": {
+      "volume": "research",
+      "sha256": "5cc04b35dcab4caae8734984d91ba171ab3650efdb2bf9858c3de781e09b4b58"
+    },
+    "artifacts/neural_sim_v3/production-01/cir-continuous-operator-v3/live.json": {
+      "volume": "research",
+      "sha256": "c0ad8d1c256c1191debadc6820bdef65af36295b9432ad8404e5c7c96094b740"
+    },
+    "artifacts/neural_sim_v3/production-01/dynamic-propagation-support-v4/oracle.json": {
+      "volume": "research",
+      "sha256": "1dd1dc73defe750d475a62e098635321443b5ad6429544f6a3d952f70aa772d9"
+    },
+    "artifacts/neural_sim_v3/production-01/dynamic-propagation-support-v4/validation.json": {
+      "volume": "research",
+      "sha256": "facd67f90248feffc8c8efeced94d5a7167966fc7447df3166cfedd4f427920f"
+    },
+    "artifacts/neural_sim_v3/production-01/dynamic-propagation-support-v4/pilot.json": {
+      "volume": "research",
+      "sha256": "1a7fa87f28256f817d74023bf5e758b6ddff84c0f666bb462e1acd21f20bc292"
+    },
+    "artifacts/neural_sim_v3/production-01/dynamic-propagation-support-v4/survival.json": {
+      "volume": "research",
+      "sha256": "2e5865a66ac7a352135c0d73939b2418a869de355bbc186fd3ecf6051fc44048"
+    },
+    "artifacts/neural_sim_v3/production-01/dynamic-propagation-support-v4/boundary-certified.json": {
+      "volume": "research",
+      "sha256": "a9b82417d12caee2c63d491d892dff387d7e46addd01a4e6028dd5c2c295de5e"
+    },
+    "artifacts/neural_sim_v3/production-01/dynamic-propagation-support-v4/live-bounded.json": {
+      "volume": "research",
+      "sha256": "5f0dd9edffb622b76359a2e55c981f68f8fe9793d37fbca5d606cd7ccd25a620"
+    },
+    "artifacts/neural_sim_v3/production-01/dynamic-propagation-support-v4/live-deduplicated.json": {
+      "volume": "research",
+      "sha256": "fe67b7c83d49a99c5fa5b79603dcee52aee5410b05abb238f2d2c29449e8e934"
+    },
+    "artifacts/neural_sim_v3/formal-analysis/verified/native-propagation-summary.png": {
+      "volume": "research",
+      "sha256": "40a4b96cc318f02d7b10093bcea42062a41286f95e8111a95113217b97ee125f"
+    },
+    "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261204T055216Z/frozen.json": {
+      "volume": "research",
+      "sha256": "20e85adce22ee342833a182de7f8349e2dc11c7bcebcea38761f64d0e5b0c91c"
+    },
+    "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261204T055216Z-check.json": {
+      "volume": "research",
+      "sha256": "280c47bd73f1bff2582edb393ea2f16a07ded694748759c837b1ce790f111dcf"
+    },
+    "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261204T055216Z-validation.json": {
+      "volume": "research",
+      "sha256": "db458605ce2bb1a80d578987145475354c3b9a48259da6c3c445353ad8a44d73"
+    },
+    "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261204T055216Z-test.json": {
+      "volume": "research",
+      "sha256": "a00752d7447cb88da924bf161441f1a50f52ea29c70cd6b56ac87ba54712afa6"
+    },
+    "artifacts/neural_sim_v3/production-01/physics-anchored-operator-v2/l40-v2-20261204T055216Z-live.json": {
+      "volume": "research",
+      "sha256": "7b940e1b6ef35ba6f0f45f8c6a540c8052f11c686848e5301a9f7e63c62f6659"
+    },
+    "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo/reference-audit-v2.json": {
+      "volume": "history-corpus504",
+      "sha256": "09299a3b37810f02ccf661dd682b2e068a742616fd5b95b790b7bae85a53f6fd"
+    },
+    "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo-identity/receipt.json": {
+      "volume": "history-corpus504",
+      "sha256": "048c720049dc13811a14de8317907df61395e51ce149940fa6646c448a94da02"
+    },
+    "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo/extension-1m2m-recovery-audit.json": {
+      "volume": "history-corpus504",
+      "sha256": "0399a01bc581764281edcf64873bea5b1661972ef22c0b31a305564e6f46b410"
+    },
+    "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo/l40-verification-receipt-gpu1.json": {
+      "volume": "history-corpus504",
+      "sha256": "2968bbaf2a84ebf190492cf3d3d9ba76be50e8c5f0848ba7fd9185bae0772768"
+    },
+    "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/trusted-wave-operator/spatial-replay-l40-gpu1/trained.json": {
+      "volume": "history-corpus504",
+      "sha256": "562cc42ef1d1cfb5fcaefc4ce41e22776cc5d2b887b2ceb04503d7f310011cac"
+    },
+    "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo-identity/high-budget-gate.json": {
+      "volume": "history-corpus504",
+      "sha256": "0a6581bad5922c800812fa77826caa1bd0da5b5579e7ad866d545cecff6792d4"
+    },
+    "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo/reference-l40-1m2m-comparison.json": {
+      "volume": "history-corpus504",
+      "sha256": "afd7d0be2c69caf21d03671c680770329f8a2b299f146c3876f027333c8e147d"
+    },
+    "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/trusted-wave-operator/reference-final/result.json": {
+      "volume": "history-corpus504",
+      "sha256": "8f9f7aa85a506bc6ef47ea8be8cb53845542fc00c07535be0637b231e34390d2"
+    },
+    "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/trusted-wave-operator/frozen-eval.json": {
+      "volume": "history-corpus504",
+      "sha256": "f81d486a9b6baa9a2769168d0ab555b326a44a91cb6a859550c39139698ac238"
+    },
+    "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo/full64-eval-final.json": {
+      "volume": "history-corpus504",
+      "sha256": "b1da1d692240e7d29fba9083d1abd7388fc95f4289696658558b24dbaa8350fd"
+    },
+    "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/trusted-wave-operator/live-eval.json": {
+      "volume": "history-corpus504",
+      "sha256": "8f38739008800fdb05e22cff913a6dca39cc6dd8573f2586ec22be14c80fdf50"
+    },
+    "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/pnwo-identity/spectral/l40-gpu1.json": {
+      "volume": "history-corpus504",
+      "sha256": "c0eb3323d1e4314ccb928be77da190c0612107017a3456bb62b64ab21ae7d95d"
+    },
+    "artifacts/neural_sim_v3/production-01/corpus-504/accelerated/physics-study/trusted-wave-operator/receipt.json": {
+      "volume": "history-corpus504",
+      "sha256": "29acff44d920491ce34d20ac301bb759c408d9d5f2d5765beb4135d05a944e0f"
+    },
+    "artifacts/neural_wireless_environment_v1/study-receipt.json": {
+      "volume": "research",
+      "sha256": "97e3749f2f9c8dc27155e244459cfc14b3c3f548b6f01e018d6a8e288a756e60"
+    },
+    "artifacts/neural_wireless_environment_v1/live-resident.json": {
+      "volume": "research",
+      "sha256": "4f088d52d00e6537bba30819d6effbffe06897283d615418f26cff1c7ae70f2c"
+    },
+    "artifacts/neural_wireless_environment_v1/static-physical/results.json": {
+      "volume": "research",
+      "sha256": "7ddcd3f2f56df0d11d108e370232723cbb0658eee2ec6b8245ad65403e22a006"
+    },
+    "artifacts/neural_wireless_environment_v1/static-physical/region.json": {
+      "volume": "research",
+      "sha256": "178764c1d356f6b472dd573703e166a377b65f5f8d1d552e39446b9395199ba3"
+    },
+    "artifacts/neural_wireless_environment_v1/dynamic-physical/results.json": {
+      "volume": "research",
+      "sha256": "5487806ecb2b5bfa188b92471e974be10e58d8f0d913be6b3a116ef9fa8e77ec"
+    },
+    "artifacts/neural_wireless_environment_v1/archive-audit.json": {
+      "volume": "research",
+      "sha256": "9d59ac8a7f0929fca7c9533edbd71966fa1c429dff5463429803c54e06c4ec46"
+    },
+    "artifacts/neural_wireless_environment_v1/plan.json": {
+      "volume": "research",
+      "sha256": "a383ebec32aa48445a547b546cd7a8695b7188f0cdfb5f7ad46aae1d9735c55b"
+    },
+    "artifacts/neural_wireless_environment_v1/static-pack-8/manifest.json": {
+      "volume": "research",
+      "sha256": "1b80a8ff2fd444c5d851ac130cf46921192b4cc3ed2cab228ca18cf75f291482"
+    },
+    "artifacts/neural_wireless_environment_v1/dynamic-pack-8/manifest.json": {
+      "volume": "research",
+      "sha256": "f0514be31eb2b955e23ff2970652c9daa9092c23e49ed0ffac05cb2afeb2eac7"
+    },
+    "artifacts/neural_wireless_environment_v1/reference-static-200000/run.json": {
+      "volume": "research",
+      "sha256": "45718dd8b62d10fcd74cddabd7c59bd386467f52d8fd2678cf09320f87043505"
+    },
+    "artifacts/neural_wireless_environment_v1/static-physical/replay-region.json": {
+      "volume": "research",
+      "sha256": "3b761e0b1ab6b624c69a6b6723d9f5e011399654d245e26d041072c319e462e5"
+    },
+    "artifacts/neural_wireless_environment_v1/static-physical/replay-validation.json": {
+      "volume": "research",
+      "sha256": "a170c046a4693618f323fbf301dd474be6b2376e5d52eded524aac0adedb5a42"
+    },
+    "artifacts/neural_wireless_environment_v1/dynamic-physical/replay-validation.json": {
+      "volume": "research",
+      "sha256": "08503042d45d91dcabac8befe1d3b4cae37b52a5b1414e8eff4d95e1af599315"
+    },
+    "artifacts/neural_wireless_environment_v1/dynamic-composition-audit.json": {
+      "volume": "research",
+      "sha256": "ad76dcc99854ed2181d13e712da96ca409889028bda08a58effcbc679cfffd53"
+    },
+    "artifacts/neural_wireless_environment_v1/static-span-oracle.json": {
+      "volume": "research",
+      "sha256": "d1499e87c077db2133ba73b70595551b80adf3519b9a5d2a12a61a2fa9a9019b"
+    },
+    "artifacts/neural_wireless_environment_v1/dynamic-span-oracle.json": {
+      "volume": "research",
+      "sha256": "d46243f2c0edafc9b9fc3d795261e621a8575c99a7d232c278e3f4ebbec666cb"
+    },
+    "artifacts/neural_wireless_environment_v1/static-reference-attribution.json": {
+      "volume": "research",
+      "sha256": "a3f3dbff976c7d5ee675e226cf19ec1a9af7d1c95aa479de9f988c00023827c3"
+    },
+    "artifacts/neural_wireless_environment_v1/field-budget-sensitivity.json": {
+      "volume": "research",
+      "sha256": "6e8502e69343bf9882243e23a49cee5cb1abdd0b5e3aba9c60a4070dd5039ed7"
+    },
+    "artifacts/neural_wireless_environment_v1/v4-phase-parity.json": {
+      "volume": "research",
+      "sha256": "49857e56d83bfffc37eb5e6575f73438a0a5967dda4fc8b598b9cc5a7a99fa7f"
+    },
+    "artifacts/neural_wireless_environment_v1/graphs.json": {
+      "volume": "research",
+      "sha256": "6d0ac1890fcfbd608d1124f4c9111b34001660ab77ba56e0b52318080633cf19"
+    },
+    "artifacts/neural_wireless_environment_v1/live.json": {
+      "volume": "research",
+      "sha256": "e55d46a97515048a187e7c94608b5247c5660d06d1b3d0333225f060e5e82d41"
+    },
+    "artifacts/neural_wireless_environment_v1/live-graph.json": {
+      "volume": "research",
+      "sha256": "59cce6179f835181d23d790fe92d95e57e263dc84cd1228ab2c7db4c88e8e3ba"
+    },
+    "artifacts/neural_wireless_environment_v1/static-physical/deployment.json": {
+      "volume": "research",
+      "sha256": "3c00feceacc68e11906ba42197237a578e2322386cff617f3f8b7a7754c5d171"
+    },
+    "artifacts/neural_wireless_environment_v1/dynamic-physical/deployment.json": {
+      "volume": "research",
+      "sha256": "a2e7e5a67eda5dd050ca55731b52ac918785f995c3f093b22ea0fc393892e2c0"
+    },
+    "artifacts/neural_wireless_environment_v1/stress-1000.json": {
+      "volume": "research",
+      "sha256": "98fd50c62e9aee2415953f837b6f26a257e836fe4646fce199908aad5c29aba8"
+    },
+    "artifacts/neural_wireless_environment_v1/stress-1000-resident.json": {
+      "volume": "research",
+      "sha256": "37ebecc483a5e12d01f0629e90ae9852d7cbf7bf6fd1e741a50628340ad0762d"
+    },
+    "artifacts/neural_wireless_environment_v2/study-receipt.json": {
+      "volume": "research",
+      "sha256": "9c421e9a9425b3b7c215e9f5163f793ead183b2bf7111f65b87616b82a230839"
+    },
+    "artifacts/neural_wireless_environment_v2/benchmark-v2-recheck.json": {
+      "volume": "research",
+      "sha256": "d94504bba0b6c1ea614cbb79e273ea8c1413c04ee0b73ce50c718356519605b6"
+    },
+    "artifacts/neural_wireless_environment_v2/strict-span.json": {
+      "volume": "research",
+      "sha256": "4ca2dceb67da54be4467c12dadf06c8f72f5546dea6c3785d7758446682b4e08"
+    },
+    "artifacts/neural_wireless_environment_v2/modal-smoothness.json": {
+      "volume": "research",
+      "sha256": "7fe5e83e1dfa3a875724767a06e2e42570ab0598a36ee566ae65631ec4c6a32c"
+    },
+    "artifacts/neural_wireless_environment_v2/plan.json": {
+      "volume": "research",
+      "sha256": "b7701150ff000465f4a5b09f39445842789bfc07c1fa9d00d39fa3a426947f43"
+    },
+    "artifacts/neural_wireless_environment_v2/dataset/manifest.json": {
+      "volume": "research",
+      "sha256": "8bdf48655ba152f71a0b60490225265094abff26620b068789ca58d11eba87d4"
+    },
+    "artifacts/neural_wireless_environment_v2/materials.json": {
+      "volume": "research",
+      "sha256": "46457257e8f4b1d07bfaf92abb69b693f8012b1a679e4011520d2c6993ebd530"
+    },
+    "artifacts/neural_wireless_environment_v2/long-plan.json": {
+      "volume": "research",
+      "sha256": "8d49bf3e5c890d8de4cb011321f518b95409d89cac8c41957803b8dcbae08ecb"
+    },
+    "artifacts/neural_wireless_environment_v2/model-composed/evaluation.json": {
+      "volume": "research",
+      "sha256": "0ff16b2d104d72bddf78d2abf4d4c77aa0ee74cc78c0427e0304e24e57301ecd"
+    },
+    "artifacts/neural_wireless_environment_v2/model-visibility/evaluation.json": {
+      "volume": "research",
+      "sha256": "43cf1a11e11fb94347c0444c5fb40b38f16078b54372a0cfee2a96b0b85264f0"
+    },
+    "artifacts/neural_wireless_environment_v2/los-visibility-audit.json": {
+      "volume": "research",
+      "sha256": "9783d409383e7345751bc8744c6febcb05044d7dfdb1ac2dd77be3cd0c6acae7"
+    },
+    "artifacts/neural_wireless_environment_v2/long-evaluation.json": {
+      "volume": "research",
+      "sha256": "20241adc3c8a99f7d051898bfc3b592bc89c1a839eac7748e2108a9854991478"
+    },
+    "artifacts/neural_wireless_environment_v2/reference-audit.json": {
+      "volume": "research",
+      "sha256": "580f65202e57fef10833cb4d95c54b6737158637e3b651d79f4eae0882c86cdf"
+    },
+    "artifacts/neural_wireless_environment_v2/benchmark-v1-compact.json": {
+      "volume": "research",
+      "sha256": "ecdcb683aef8753bd59093ed47367e1238ae5ff99c2a082f9d292283f80cffcd"
+    },
+    "artifacts/neural_wireless_environment_v2/benchmark-v2.json": {
+      "volume": "research",
+      "sha256": "b29994f51834fd41010c16cb93a9b4b8d5924c1bb30432382af55b1e9254df2b"
+    },
+    "artifacts/neural_wireless_environment_v2/stress-1000-v2.json": {
+      "volume": "research",
+      "sha256": "c2a8f1d9678ec799bf467ac2687623c1d4da84dc1cb5124f106c39db39478faf"
+    },
+    "artifacts/neural_wireless_environment_v2/stress-10000-v2.json": {
+      "volume": "research",
+      "sha256": "c9b1ce81caeb712563cebefad2ffe3d0568974b80370ae4086d55cd71c6b0f1c"
+    },
+    "artifacts/neural_wireless_environment_v3/plan.json": {
+      "volume": "research",
+      "sha256": "c342b369a7f08a79dd743e97f00284b9defdefa20e3cff1dc4d2b5c013eceaaf"
+    },
+    "artifacts/neural_wireless_environment_v3/dataset/manifest.json": {
+      "volume": "core",
+      "sha256": "960c662856e5906f0f0afac23e56bea8c64d527c40cc3de384f62bcc3ccdb6e0"
+    },
+    "artifacts/neural_wireless_environment_v3/actor-ray-parity.json": {
+      "volume": "research",
+      "sha256": "462b82d79ab46cacd5ab8f8715e6adf112e3b4e0a1a4d93a6dd80c52aa5ca29c"
+    },
+    "artifacts/neural_wireless_environment_v3/dynamic-oracle.json": {
+      "volume": "research",
+      "sha256": "c327c8cb21528f6e331581273ab2bfcf4305b225f0bfd0a79c269f800fc9a754"
+    },
+    "artifacts/neural_wireless_environment_v3/model-learn/evaluation.json": {
+      "volume": "research",
+      "sha256": "1cf05594a22395951d41bda86d0ddadaca4b367eee907f155bb3fa25a3fc1ddb"
+    },
+    "artifacts/neural_wireless_environment_v3/layout-adaptation.json": {
+      "volume": "research",
+      "sha256": "be1c080b9307b7fe4ce9a140be9676f78693d2f03f0ee822c42bc84116ff4936"
+    },
+    "artifacts/neural_wireless_environment_v3/post-freeze-diagnostics.json": {
+      "volume": "research",
+      "sha256": "17036e1928ed270d731f88518c78c58a3becd6a492595d9d57cf3e74bb5828e9"
+    },
+    "artifacts/neural_wireless_environment_v3/reference-audit.json": {
+      "volume": "research",
+      "sha256": "369ce839be7a3f340e564ca5d2835ab6be11a2f7bf7588278f69861842c7af92"
+    },
+    "artifacts/neural_wireless_environment_v3/decision-audit.json": {
+      "volume": "research",
+      "sha256": "968969e0a62c4a1d5afc9cb47a46ae91dae2dc28771ebd06279a212fb6dfed6d"
+    },
+    "artifacts/neural_wireless_environment_v3/timing-equivalence-v2.json": {
+      "volume": "research",
+      "sha256": "5dbe1e395faf1abe9be9803a2218df061137a4ffbae158493a8a437332c48dbe"
+    },
+    "artifacts/neural_wireless_environment_v3/endpoint-equivalence.json": {
+      "volume": "research",
+      "sha256": "5c97147d2c19239a7d80a5a5513a93ab5d77be9d2e8e79d2aba5ee103ec20e3e"
+    },
+    "artifacts/neural_wireless_environment_v3/timing-v3-packed.json": {
+      "volume": "research",
+      "sha256": "f77b30bf374d2566b5d8344568bacd199b8e08a702e738774c299fe9485295eb"
+    },
+    "artifacts/neural_wireless_environment_v3/stress-1000-telemetry.json": {
+      "volume": "research",
+      "sha256": "43123338512da204ea34fa4e570719b3104df23ffe32df3bc98821515dfd0b63"
+    },
+    "artifacts/neural_wireless_environment_v3/stress-1000-normal-packed.json": {
+      "volume": "research",
+      "sha256": "531c76d1f0898984bda9633dfd518452de640476848000fe553170227a036c2d"
+    },
+    "artifacts/neural_wireless_environment_v3/stress-10000-normal-packed.json": {
+      "volume": "research",
+      "sha256": "de9ef48a539ad7a768b910a04c843d6bb042f393f8347025f5a3d8f3e962a990"
+    },
+    "artifacts/neural_wireless_environment_v3/holdout/trajectory/result.json": {
+      "volume": "research",
+      "sha256": "ddd621491517391d6d842eeb86a31b01a65d11585a21fa6d9f742ca49c717cf9"
+    },
+    "artifacts/neural_wireless_environment_v3/holdout/trajectory/witness-visibility.json": {
+      "volume": "research",
+      "sha256": "5c70025dee69c3e14fe53977fb9ef23a88a363f968942e9d53ed3b7fbff0e460"
+    },
+    "artifacts/neural_wireless_environment_v3/holdout/paired-models.json": {
+      "volume": "research",
+      "sha256": "1368dd758a9d58e20837d73bbea4331b04fac5157e1b2039ffdcc086f2dec75f"
+    },
+    "artifacts/neural_wireless_environment_v3/holdout/policy/result.json": {
+      "volume": "research",
+      "sha256": "79a012c73aee3f41924936e4f1a377379b1bf7a6cca093588badd680c15e97de"
+    },
+    "artifacts/neural_wireless_environment_v3/final-study-receipt.json": {
+      "volume": "research",
+      "sha256": "2b614cb40f2ba3111086372757f7bb0c73a1517c9ad299c4f1a1aeb70442bab1"
+    },
+    "artifacts/neural_wireless_environment_v4/plan.json": {
+      "volume": "research",
+      "sha256": "d50d996d234efe3635f52508d7c23634de65306d8b1e660deadb5171222ca82e"
+    },
+    "artifacts/neural_wireless_environment_v4/data/manifest.json": {
+      "volume": "research",
+      "sha256": "4ddd078218e4c4399c9f91ae2262741cbda1a6989642abfe4148b0c82cc70f97"
+    },
+    "artifacts/neural_wireless_environment_v4/cert15-audit.json": {
+      "volume": "research",
+      "sha256": "8ebe138d68cd42d854ff665d50daa8dda94f7ee79a35237e446878cf7959ab19"
+    },
+    "artifacts/neural_wireless_environment_v4/evaluation/results.json": {
+      "volume": "research",
+      "sha256": "9b45039da5f4c8313d5dd0ff35377e4cb50756ff2f1b2bcfd3fc7545a1825a37"
+    },
+    "artifacts/neural_wireless_environment_v4/actor-rejection.json": {
+      "volume": "core",
+      "sha256": "0cbe2966179af26a3a61a9e76b14f6b45298a5953deef4e458300223efa12d9a"
+    },
+    "artifacts/neural_wireless_environment_v4/multiplicity-audit.json": {
+      "volume": "research",
+      "sha256": "5551976ced220529773a5f658e409dbde19f70cc60c532f493c40ffa8c93e793"
+    },
+    "artifacts/neural_wireless_environment_v4/fit/fit.json": {
+      "volume": "core",
+      "sha256": "4437ce364eb269edfe51766523c95848cc57e3deeb1fcf9a65eb3c9caa0b38b3"
+    },
+    "artifacts/neural_wireless_environment_v4/mechanical-ladder/result.json": {
+      "volume": "research",
+      "sha256": "7c8d2dd496c781e2414520ff217b017f323f58741ce0a79c20d6ce5a93f74a65"
+    },
+    "artifacts/neural_wireless_environment_v4/motion-decomposition.json": {
+      "volume": "research",
+      "sha256": "12334f6cea094415f6bea3454dfc5281b933dfea223b2d8422afe7f5ff337d69"
+    },
+    "artifacts/neural_wireless_environment_v4/reference-audit.json": {
+      "volume": "research",
+      "sha256": "b7bc5088f462497d4fbc02e6fdf9679f5ed1d35c273042491e87dd6e50570a1e"
+    },
+    "artifacts/neural_wireless_environment_v4/rzf.json": {
+      "volume": "research",
+      "sha256": "fc32da7a39d02045204bd819d7bc41997864490a5d2b8ad79805fc243ebbbef8"
+    },
+    "artifacts/neural_wireless_environment_v4/holdout-plan.json": {
+      "volume": "research",
+      "sha256": "b5c689b532f09339a0639beada6066db88ee09eacbaab48b04289794620afa4e"
+    },
+    "artifacts/neural_wireless_environment_v4/holdout/policy/result.json": {
+      "volume": "research",
+      "sha256": "bf201e7459139192cace8076eda6d1182234284f88cf328c606bc43548ba9371"
+    },
+    "artifacts/neural_wireless_environment_v4/holdout/route/result.json": {
+      "volume": "research",
+      "sha256": "47bc06210bd7fbb95d22b2d2635644bc2491392479b86f89086b6fd55eff6a90"
+    },
+    "artifacts/neural_wireless_environment_v4/numeric-parity.json": {
+      "volume": "research",
+      "sha256": "e7dae290c02645f407edd213b767fa60dca0ba87c0486a69ceb0740da3682333"
+    },
+    "artifacts/neural_wireless_environment_v4/timing-continuous.json": {
+      "volume": "research",
+      "sha256": "ba4c8775468f499fc83ba4043452ad905047dd6436dfd5905491b132b4f859c4"
+    },
+    "artifacts/neural_wireless_environment_v4/timing-branch.json": {
+      "volume": "research",
+      "sha256": "6fdb8a0a6ac409458b95328ffbbba317ab35de398f2a984160ce1cb3d5d757e5"
+    },
+    "artifacts/neural_wireless_environment_v4/gpu-components.json": {
+      "volume": "research",
+      "sha256": "4d7c59de0faf4c3e5b05f7a4a081bee545b04757af57b225c31986f33595faeb"
+    },
+    "artifacts/neural_wireless_environment_v4/stress-1000.json": {
+      "volume": "research",
+      "sha256": "4caf6fb07277ab54e2f6884b3f181f753aadc688257855fc80fcc60c410e7714"
+    },
+    "artifacts/neural_wireless_environment_v4/stress-10000.json": {
+      "volume": "research",
+      "sha256": "737af1a46fa79afef2fb5d5af3ef12d95f9c2f23b9d0dda623edc93a9663abe6"
+    },
+    "artifacts/neural_wireless_environment_v4/stress-telemetry.json": {
+      "volume": "research",
+      "sha256": "9712a4ce919cc1c212593a9244198c4738260807f312664469ae4a2df57fbbd5"
+    },
+    "artifacts/neural_wireless_environment_v4/holdout/paired-baselines.json": {
+      "volume": "research",
+      "sha256": "499e8436c3c19da65182b73c8eccc1820ee01e87cfb9f5556326ab37bf31ee13"
+    },
+    "artifacts/neural_wireless_environment_v4/visibility-parity.json": {
+      "volume": "research",
+      "sha256": "e54975d56fdc29ab396496020e5fcc0c3bc4ddcc9b54c253d0c5e0c52bd89356"
+    },
+    "artifacts/neural_wireless_environment_v4/study-receipt.json": {
+      "volume": "research",
+      "sha256": "1e30177f0be72883fa48a34fa250fbc339eebae859097f28d7fa93b0bd651c02"
+    },
+    "artifacts/scene_specific_action_evolution_v1/scenario-domain.json": {
+      "volume": "research",
+      "sha256": "52a02fd09f7876ff092c4d2230fc0f1816d1a036c321565fb69b22d251c36505"
+    },
+    "artifacts/scene_specific_action_evolution_v1/panel-audit.json": {
+      "volume": "research",
+      "sha256": "f30cdb9d4dc23c422dd0c237d5a436f21df5fc56129e2782ba0cb23900fcb387"
+    },
+    "artifacts/scene_specific_action_evolution_v1/multiplicity-audit.json": {
+      "volume": "research",
+      "sha256": "0c50a403183cab8c33e01b8603a12eb3d936e843259da2c77fce396ea1c9f33e"
+    },
+    "artifacts/scene_specific_action_evolution_v1/cross-action-reference.json": {
+      "volume": "research",
+      "sha256": "9bda359e4133cf1ae628930758dc25424b8857c15f937e827af715b538559eb7"
+    },
+    "artifacts/scene_specific_action_evolution_v1/certified-model-comparison.json": {
+      "volume": "research",
+      "sha256": "621f5909c886b691890960bf4e93db5d8c79bafe271a31e54691d87cf9e0b048"
+    },
+    "artifacts/scene_specific_action_evolution_v1/strong-actor-probe/result.json": {
+      "volume": "research",
+      "sha256": "436cfa2654230f261b2bb386ddbc6310e677cb2582f4344b9d581a240ee4bd1e"
+    },
+    "artifacts/scene_specific_action_evolution_v1/capture-shards.json": {
+      "volume": "research",
+      "sha256": "f7d6906c824ed31fde9073b59a33b7f371512e19c7776e97a8824e3fadcdba1e"
+    },
+    "artifacts/scene_specific_action_evolution_v1/dataset/manifest.json": {
+      "volume": "research",
+      "sha256": "5bb6cda92ea284477c042fec24ba351391cb9b70265c6285c3aa47d718d29eec"
+    },
+    "artifacts/scene_specific_action_evolution_v1/study-receipt.json": {
+      "volume": "research",
+      "sha256": "ca3347976e4c1dcb8d5ed71f68da01637bdd1147ff5e8333875b30724bd42a3d"
+    },
+    "artifacts/scene_specific_action_evolution_v1/fit/index.json": {
+      "volume": "research",
+      "sha256": "02e3aae0a47b724dfca3d41825c4396031f9d79f9aba0f8bec1ad07868074d1d"
+    },
+    "artifacts/scene_specific_action_evolution_v1/operator-parity.json": {
+      "volume": "research",
+      "sha256": "ff0dc9f07ad9a3bda5ca7eb7b713a5cc3457c12c153328641b1e0c574dded4a8"
+    },
+    "artifacts/scene_specific_action_evolution_v1/evaluation/episodes-12.json": {
+      "volume": "research",
+      "sha256": "878962c9918da503f442ebd9d572c728e9cd5504b3832e3b7ec3748e548647b1"
+    },
+    "artifacts/scene_specific_action_evolution_v1/evaluation/baselines.json": {
+      "volume": "research",
+      "sha256": "206b831a3ea3368a197412ffaa57eee20022dadff561e8144f9b00732185f825"
+    },
+    "artifacts/scene_specific_action_evolution_v1/transition-audit.json": {
+      "volume": "research",
+      "sha256": "8a42490484a78ea4239cc8c25a5f908dc088b5c3b6dd8ea5bd2691a3795b8d43"
+    },
+    "artifacts/scene_specific_action_evolution_v1/evaluation/episodes-4.json": {
+      "volume": "research",
+      "sha256": "16dc79fe51ae2c80a1a7c04ad4a214c2f25240e7987f3ff4665bed077823b2cf"
+    },
+    "artifacts/scene_specific_action_evolution_v1/evaluation/episodes-8.json": {
+      "volume": "research",
+      "sha256": "98ccbb61f3d505d93a50a8ee439fdb46707acbcd63ea692a625ca0701d546249"
+    },
+    "artifacts/scene_specific_action_evolution_v1/long-holdout/result.json": {
+      "volume": "research",
+      "sha256": "c9a2f843fb1cb0b4fb4101c4e80871176b9367efbe9cc8d568017fac8bd6486e"
+    },
+    "artifacts/scene_specific_action_evolution_v1/evaluation/branches.json": {
+      "volume": "research",
+      "sha256": "41fdc338306520d8f72d0957bfcf3a9f4df4a7c2c0cbf207900e63c5663aecc9"
+    },
+    "artifacts/scene_specific_action_evolution_v1/propagation-timing.json": {
+      "volume": "research",
+      "sha256": "9c9317744763a7200fbab537124b0145a3ade4b1dd3b63ec28d9cb54540388ca"
+    },
+    "artifacts/scene_specific_action_evolution_v1/mechanical-equivalence.json": {
+      "volume": "research",
+      "sha256": "800ad9b42389fc71054033b3b38e517c2f5d89156beca172c12415b89f37d773"
+    },
+    "artifacts/scene_specific_action_evolution_v1/resident-output-parity.json": {
+      "volume": "research",
+      "sha256": "1ba090516fb2ef2173b968c0cafb431f627dc7775e2ec73759142b56df422689"
+    },
+    "artifacts/scene_specific_action_evolution_v1/stress-1000.json": {
+      "volume": "research",
+      "sha256": "db0f7c22c813a05075bd9625c60d6bef69ab82640550193d0bffa0c01d51884d"
+    },
+    "artifacts/scene_specific_action_evolution_v1/stress-10000.json": {
+      "volume": "research",
+      "sha256": "77795301e540159a626b34ce9fb3ea9c8a8f5b24baaf2728557c4e44475aeb04"
+    },
+    "artifacts/scene_specific_action_evolution_v1/timing-continuous-affinity.json": {
+      "volume": "research",
+      "sha256": "49af2bbd49f6827784d281e4efae9c09128f9f4dfc5eaa0f584a2da2bd127a7a"
+    },
+    "artifacts/scene_specific_action_evolution_v1/timing-branch.json": {
+      "volume": "research",
+      "sha256": "6c82515540c12da59b77ead983a6005163a1c7d7ec91fc8b63c712e539ea1001"
+    },
+    "artifacts/scene_specific_action_evolution_v2/baseline-integrity.json": {
+      "volume": "research",
+      "sha256": "88ef84e9b80ea016811f42268915f0d5157b8d0121fdaf6a8eb29e66363d4f8b"
+    },
+    "artifacts/scene_specific_action_evolution_v2/plan.json": {
+      "volume": "research",
+      "sha256": "2b0d4ffdfde479c62906c96c6c9120916557e2232bb3584ebf763aa19052cafd"
+    },
+    "artifacts/scene_specific_action_evolution_v2/certification-gate.json": {
+      "volume": "research",
+      "sha256": "0206361d4cb0916bca4be9f59fe9f72d775f3de2d50ef9733ce2f8a29e355f1c"
+    },
+    "artifacts/scene_specific_action_evolution_v2/reference-diagnostics.json": {
+      "volume": "research",
+      "sha256": "1e59cc12581dc75b66f6094dc6080a8b6f9f38d0e0ec5e627e978640dc5a4f5b"
+    },
+    "artifacts/scene_specific_action_evolution_v2/certified-microtrajectory.svg": {
+      "volume": "research",
+      "sha256": "c756cce687154a61a68c3b3d1b12f0bb9d2a022157a3f8954fba4a49ed27be36"
+    },
+    "artifacts/scene_specific_action_evolution_v2/fit/frozen.json": {
+      "volume": "research",
+      "sha256": "ba6da25296ac1d6d6ef9e71c0907c144811ff40acd7a3f156e036b1df563ab36"
+    },
+    "artifacts/scene_specific_action_evolution_v2/face-bank.json": {
+      "volume": "core",
+      "sha256": "006a16f9f9d14809b6ec5921288d88382312e19d781e1d29bef42727215fbdfc"
+    },
+    "artifacts/scene_specific_action_evolution_v2/evaluation.json": {
+      "volume": "research",
+      "sha256": "50946f9fb6dc66bd11825596dd6d523b86f85ddc1aa58ad0f945a9b0a13b1f57"
+    },
+    "artifacts/scene_specific_action_evolution_v2/actor-independent.json": {
+      "volume": "research",
+      "sha256": "d7d014bd4d4ff2746e47413695f0c2b265a6edb11ede2d1fda1552b906a0ad98"
+    },
+    "artifacts/scene_specific_action_evolution_v2/mechanical-v2.json": {
+      "volume": "research",
+      "sha256": "20dfbaf9563bfce9fe2dc6f7c26283f69cddd4cefea81951f50ddd22988063cd"
+    },
+    "artifacts/scene_specific_action_evolution_v2/numeric-v2.json": {
+      "volume": "research",
+      "sha256": "5ffa1539600d8f38eefb89ae02ebeb771a037dc7ff9108e6541a490a29258260"
+    },
+    "artifacts/scene_specific_action_evolution_v2/propagation-v2.json": {
+      "volume": "research",
+      "sha256": "373e94feda7602b1de8a8a26f63a58e9e8b639fdb05b75818bb436dd447b6936"
+    },
+    "artifacts/scene_specific_action_evolution_v2/operator-timing-breakdown.json": {
+      "volume": "research",
+      "sha256": "2978ad2c634287a2fd6915acad4d243bcfb153ec717b3246b80222af9f92cb81"
+    },
+    "artifacts/scene_specific_action_evolution_v2/timing-continuous.json": {
+      "volume": "research",
+      "sha256": "11f89d9755fc3fe1a0adb5c5457b445adff145472211c01961486fa078241204"
+    },
+    "artifacts/scene_specific_action_evolution_v2/stress-10000.json": {
+      "volume": "research",
+      "sha256": "48daf3dacf611ae51a7b82b3f4fa3e594bd412b0381ace8414561a66633913d4"
+    },
+    "artifacts/scene_specific_action_evolution_v2/timing-branch.json": {
+      "volume": "research",
+      "sha256": "f9f249d1a4b5a30c112dc642d4be8853d0ec69432ea215c04519514b1e202303"
+    },
+    "artifacts/scene_specific_action_evolution_v2/long/prediction-commit.json": {
+      "volume": "research",
+      "sha256": "777deef6d71cc8637f4daed2e24bdeb3811a2abe780c04f59fdebeeb978e1039"
+    },
+    "artifacts/scene_specific_action_evolution_v2/long/result.json": {
+      "volume": "research",
+      "sha256": "69676da89c698cf52a370a75574b4f55d4da2e5d5e7f2214065b66ccee0c3c6c"
+    },
+    "artifacts/scene_specific_action_evolution_v2/study-receipt.json": {
+      "volume": "research",
+      "sha256": "3fc131173b9cc4a9a3786e2163c0bb1391da8c6ec9aace72a2f77164ab6a2423"
+    },
+    "artifacts/scene_specific_action_evolution_v3/plan.json": {
+      "volume": "research",
+      "sha256": "23809a150008bb860c38d26fcf7703c2ef732b9410f8e679aac59f156316a433"
+    },
+    "artifacts/scene_specific_action_evolution_v3/baseline-integrity-v3.json": {
+      "volume": "research",
+      "sha256": "8bc708bcc9216177c9ad10de8c4b7303bc3fec88e2db8d437dac25b5e6cf36be"
+    },
+    "artifacts/scene_specific_action_evolution_v3/closure/episode-00.json": {
+      "volume": "research",
+      "sha256": "9c827e446c53b080bd69a816f0ec92837863756b3b1f2d2189105d488916363f"
+    },
+    "artifacts/scene_specific_action_evolution_v3/logs/gpu-correctness-smoke.log": {
+      "volume": "research",
+      "sha256": "d5ae321a9e1ccdfebf225a0c1c2e71d03829846624e16a93d9b5cd051c7dbe7e"
+    },
+    "artifacts/scene_specific_action_evolution_v3/logs/platform-regression.log": {
+      "volume": "research",
+      "sha256": "648117ab005500c3530d8c6953554befc8968bb6e6274fb18903aff21ced5ddb"
+    },
+    "artifacts/scene_specific_action_evolution_v3/study-receipt.json": {
+      "volume": "research",
+      "sha256": "90845a355ea45020a961f249ef966f75455722c251ea8d69ba610f3717dd82d3"
+    },
+    "artifacts/scene_specific_action_evolution_v3/numeric-v3.json": {
+      "volume": "research",
+      "sha256": "7599d8cd46982a9e68a500190675d9190b82b6f6d74a0d6f40b78594a3e854ca"
+    },
+    "artifacts/scene_specific_action_evolution_v3/mechanical-v2.json": {
+      "volume": "research",
+      "sha256": "48b9a65ebf7e155378d867b010daa6c27f4c4a0e3fb7c54dec1da8b40e043424"
+    },
+    "artifacts/scene_specific_action_evolution_v3/static-visibility-evaluation.json": {
+      "volume": "research",
+      "sha256": "aa3d22799b76ff6982826235080587ba134f4e68ebaa2e0f837a7b85874ae3c3"
+    },
+    "artifacts/scene_specific_action_evolution_v3/closure/episode-31.json": {
+      "volume": "research",
+      "sha256": "b7ed0a0c3842040e9f1d1c9b8a3313a74910642bb94ff7213362404de548206f"
+    },
+    "artifacts/scene_specific_action_evolution_v3/closure/episode-41.json": {
+      "volume": "research",
+      "sha256": "316dbc527d5029fd9737ff730fceb74e3f2ebcc924836586ab0790b47639bd94"
+    },
+    "artifacts/scene_specific_action_evolution_v3/evaluation.json": {
+      "volume": "research",
+      "sha256": "236c6270ede27d60262d6164d8264666e80b3d6509c3f830d8d2a4010b9f5921"
+    },
+    "artifacts/scene_specific_action_evolution_v3/dynamic-support-audit.json": {
+      "volume": "research",
+      "sha256": "03fb772de54e1c6fed9e26e19fabe08d480afd23bdbc26f2083b1d1b9008aa7e"
+    },
+    "artifacts/scene_specific_action_evolution_v3/mixed-geometry-parity.json": {
+      "volume": "research",
+      "sha256": "6faf0d8462eef4692405c7bf18c1a3776a835b56815c3edfd4614eea4250bdfa"
+    },
+    "artifacts/scene_specific_action_evolution_v3/fit/frozen.json": {
+      "volume": "core",
+      "sha256": "fb2a3074ebb99098b97098edce8bfa6349b72aa33fd2138389188721b5e2ecf1"
+    },
+    "artifacts/scene_specific_action_evolution_v3/historical-101.json": {
+      "volume": "research",
+      "sha256": "2884bbcb2ed542a7eab0a78286e9a0c9a2ff280c5eb93fe13fba049ff73b91c3"
+    },
+    "artifacts/scene_specific_action_evolution_v3/static-fusion.json": {
+      "volume": "research",
+      "sha256": "7502b3c055c30dc5e44e716c46633ee330967b876605bd997b5fde0581d7b616"
+    },
+    "artifacts/scene_specific_action_evolution_v3/operator-timing.json": {
+      "volume": "research",
+      "sha256": "0f0d094d29a3ba781313696cd57a6379e3eaada2ad616e7188a4a19f2de67b95"
+    },
+    "artifacts/scene_specific_action_evolution_v3/actor-sparsity-diagnostic.json": {
+      "volume": "research",
+      "sha256": "dc02769452c3bd7cf330ba3689207c4b2ae9e16762699d4c8b4f7202eb845df6"
+    },
+    "artifacts/scene_specific_action_evolution_v3/timing-continuous.json": {
+      "volume": "research",
+      "sha256": "d52b594b845ff729486c17f82ee98588c8cfc5756df67867f06a1e9fee9b6ee6"
+    },
+    "artifacts/scene_specific_action_evolution_v3/resident-breakdown.json": {
+      "volume": "research",
+      "sha256": "4ded2de35355cf36d64b50f09059a15a09f0eac97620a6a13729cfa23469019c"
+    },
+    "artifacts/scene_specific_action_evolution_v3/paired-complete-step.json": {
+      "volume": "research",
+      "sha256": "1437c207718442c3ddd44cb45f07c1e1a718ae5021bbbc3fb6d48b95d2960bdc"
+    },
+    "artifacts/scene_specific_action_evolution_v3/timing-branch.json": {
+      "volume": "research",
+      "sha256": "588584e47788ddcdbdf70be2bcfeb9fe65a0003fca955f54516157546fb7bf9b"
+    },
+    "artifacts/scene_specific_action_evolution_v3/long/prediction-commit.json": {
+      "volume": "research",
+      "sha256": "fad282040116206f675c32e4d705e717e0c55a2e1cbecdb9ff8f3a40c48c5263"
+    },
+    "artifacts/scene_specific_action_evolution_v3/long/result.json": {
+      "volume": "research",
+      "sha256": "c0a0e564528fa480df04324dd2de8be7a3344eae9bdf301faeb8e0ddcd0d98c1"
+    },
+    "artifacts/scene_specific_action_evolution_v3/stress-1000.json": {
+      "volume": "research",
+      "sha256": "06fc22b50805f3fc112e55292271b68d0383236fc7edbf649d011c00e285ef10"
+    },
+    "artifacts/scene_specific_action_evolution_v3/stress-10000.json": {
+      "volume": "research",
+      "sha256": "2022961a0344d9d54cf7ea631858965dcdd3682b37bec004709ad2df13026dd8"
+    }
+  }
+}

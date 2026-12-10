@@ -8,7 +8,7 @@
 nvidia-smi
 git clone https://github.com/ReamonYim/WiWo-MA.git
 cd WiWo-MA
-git checkout --detach <迁移回执中的已核验提交SHA>
+git checkout --detach research-ssnaes-v3-20261209-r2
 ```
 
 归档目录还提供与快照匹配的 Git bundle 时，可以离线执行 `git clone /path/to/WiWo-MA.bundle WiWo-MA`，然后检出回执中的 SHA。以实际回执中的分支、提交和 tag 状态为准。
@@ -23,13 +23,13 @@ scripts/setup/bootstrap.sh
 
 ## 3. 取得私有资产
 
-公开 Git 含源码、配置、报告和清单。Town02、派生传播表、权重、原生 CSI/CIR、历史日志及封存数据经授权私下传输。将实际迁移回执指定的 `private/` 目录复制到目标机器。拥有源服务器 SSH 访问时，可用 `rsync -avP SOURCE_HOST:/path/to/private/ /path/to/private/` 断点续传。使用同一归档的 `SHA256SUMS` 校验压缩分卷；`archive-index.json` 还记录解压大小和每个文件的 SHA-256。
+公开 Git 含源码、配置、报告和清单。Town02、派生传播表、权重、原生 CSI/CIR、历史日志及封存数据经授权私下传输。将实际迁移回执指定的 `private/` 目录复制到目标机器。拥有源服务器 SSH 访问时，可用 `rsync -avP SOURCE_HOST:/path/to/private/ /path/to/private/` 断点续传。使用同一归档的 `SHA256SUMS` 校验压缩分卷。`archive-index.json` 记录解压大小和每个文件的 SHA-256。[报告资产索引](../manifests/research-doc-links.json)给出历史报告所链接的归档分卷和文件哈希。
 
-| 档位 | 分卷 | 功能 |
-|---|---|---|
-| `core` | core | 授权 Town02 源与已导入场景、真实车体和城市场景 BVH、支持当前确定性快速读出的基础冻结表 |
-| `research` | core、research | 历史主要神经算子、DC-NWFS V1–V4、SS-NAES V1–V3、训练权重、锚点、主要数据和结果 |
-| `full` | 全部 | 另恢复 Corpus-504、Dynamic-144、历史诊断与剩余保留工件 |
+| 档位 | 分卷 | 压缩 / 解压（十进制 GB） | 功能 |
+|---|---|---:|---|
+| `core` | core | 0.263 / 0.685 | 授权 Town02 源与已导入场景、真实车体和城市场景 BVH、支持当前确定性快速读出的基础冻结表 |
+| `research` | core、research | 6.475 / 10.450 | 历史主要神经算子、DC-NWFS V1–V4、SS-NAES V1–V3、训练权重、锚点、主要数据和结果 |
+| `full` | 全部 | 16.232 / 27.296 | 另恢复 Corpus-504、Dynamic-144、历史诊断与剩余保留工件 |
 
 ```bash
 scripts/setup/wiwo assets restore /path/to/private --profile full
